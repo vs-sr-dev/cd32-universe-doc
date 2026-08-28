@@ -1,0 +1,195 @@
+=== absolute  move.w #imm,$00DFF0xx  ===
+  $DFF000 BLTDDAT    x33
+  $DFF002 DMACONR    x1
+  $DFF006 VHPOSR     x4
+  $DFF016 POTGOR     x2
+  $DFF01C INTENAR    x2
+  $DFF01E INTREQR    x1
+  $DFF034 POTGO      x4
+  $DFF080 COP1LCH    x2
+  $DFF088 COPJMP1    x2
+  $DFF096 DMACON     x2
+  $DFF09A INTENA     x13
+  $DFF09C INTREQ     x2
+  total 68 in 12 distinct registers
+
+=== base loads of $DFF000 ===
+  0x001566  lea #$dff000,a6
+  0x001dd0  lea #$dff000,a6
+  0x0023ce  lea #$dff000,a6
+  0x002c16  lea #$dff000,a6
+  0x002d24  lea #$dff000,a6
+  0x0030b8  lea #$dff000,a6
+  0x003250  lea #$dff000,a6
+  0x0032f4  lea #$dff000,a6
+  0x003346  lea #$dff000,a6
+  0x003496  lea #$dff000,a6
+  0x003556  lea #$dff000,a6
+  0x0044b0  lea #$dff000,a6
+  0x004810  lea #$dff000,a6
+  0x004966  lea #$dff000,a6
+  0x004af2  lea #$dff000,a6
+  0x0067bc  lea #$dff000,a6
+  0x006804  lea #$dff000,a6
+  0x006918  lea #$dff000,a6
+  0x00877e  lea #$dff000,a6
+  0x0092c2  lea #$dff000,a6
+  0x009e76  lea #$dff000,a6
+  0x009f80  lea #$dff000,a6
+  0x00a1b4  lea #$dff000,a6
+  0x00a1e8  lea #$dff000,a6
+  0x00a232  lea #$dff000,a6
+  0x00a2e6  lea #$dff000,a6
+  0x00a404  lea #$dff000,a6
+  0x00a4e6  lea #$dff000,a6
+  0x00a64a  lea #$dff000,a6
+  0x00a6de  lea #$dff000,a6
+  0x00a96e  lea #$dff000,a6
+  0x00a9a2  lea #$dff000,a6
+  0x00a9f4  lea #$dff000,a6
+  33 base loads
+
+=== registers reached as d16(aN) after a base load ===
+  $DFF006 VHPOSR     x8
+  $DFF00A JOY0DAT    x1
+  $DFF00B $00B       x1
+  $DFF00C JOY1DAT    x1
+  $DFF016 POTGOR     x1
+  $DFF034 POTGO      x1
+  $DFF040 BLTCON0    x19
+  $DFF042 BLTCON1    x6
+  $DFF044 BLTAFWM    x4
+  $DFF046 BLTALWM    x14
+  $DFF048 BLTCPTH    x10
+  $DFF04C BLTBPTH    x4
+  $DFF050 BLTAPTH    x19
+  $DFF054 BLTDPTH    x19
+  $DFF058 BLTSIZE    x19
+  $DFF060 BLTCMOD    x8
+  $DFF062 BLTBMOD    x4
+  $DFF064 BLTAMOD    x25
+  $DFF066 BLTDMOD    x25
+  $DFF080 COP1LCH    x1
+  $DFF088 COPJMP1    x1
+  $DFF096 DMACON     x4
+  $DFF09A INTENA     x3
+  $DFF09C INTREQ     x1
+  $DFF0BA AUD1DAT    x2
+  $DFF102 BPLCON1    x1
+  $DFF180 COLOR00    x1
+  $DFF1FC FMODE      x1
+  total 204 accesses, 28 distinct registers
+=== absolute  move.w #imm,$00DFF0xx  ===
+  $DFF000 BLTDDAT    x7
+  $DFF006 VHPOSR     x2
+  $DFF016 POTGOR     x2
+  $DFF034 POTGO      x2
+  $DFF096 DMACON     x1
+  $DFF09A INTENA     x8
+  $DFF09C INTREQ     x1
+  total 23 in 7 distinct registers
+
+=== base loads of $DFF000 ===
+  0x00003e  lea #$dff000,a6
+  0x000086  lea #$dff000,a6
+  0x000880  lea #$dff000,a6
+  0x0009ca  lea #$dff000,a6
+  0x000bec  lea #$dff000,a6
+  0x001044  lea #$dff000,a6
+  0x0014c2  lea #$dff000,a6
+  7 base loads
+
+=== registers reached as d16(aN) after a base load ===
+  $DFF006 VHPOSR     x3
+  $DFF034 POTGO      x1
+  $DFF040 BLTCON0    x8
+  $DFF042 BLTCON1    x3
+  $DFF044 BLTAFWM    x7
+  $DFF046 BLTALWM    x7
+  $DFF048 BLTCPTH    x2
+  $DFF04C BLTBPTH    x4
+  $DFF050 BLTAPTH    x8
+  $DFF054 BLTDPTH    x8
+  $DFF058 BLTSIZE    x8
+  $DFF060 BLTCMOD    x2
+  $DFF062 BLTBMOD    x4
+  $DFF064 BLTAMOD    x8
+  $DFF066 BLTDMOD    x8
+  $DFF080 COP1LCH    x2
+  $DFF088 COPJMP1    x2
+  $DFF096 DMACON     x2
+  $DFF09A INTENA     x2
+  $DFF09C INTREQ     x1
+  $DFF0FF $0FF       x1
+  $DFF102 BPLCON1    x1
+  $DFF1FC FMODE      x1
+  total 93 accesses, 23 distinct registers
+### _work/unpacked/code.prg/code.prg.000000.bin
+  lea $dff000,aN      (4?f9) : 33
+  movea.l #$dff000,aN (2?7c) : 0
+      0x001566  lea      a6
+      0x001dd0  lea      a6
+      0x0023ce  lea      a6
+      0x002c16  lea      a6
+      0x002d24  lea      a6
+      0x0030b8  lea      a6
+      0x003250  lea      a6
+      0x0032f4  lea      a6
+      0x003346  lea      a6
+      0x003496  lea      a6
+      0x003556  lea      a6
+      0x0044b0  lea      a6
+      0x004810  lea      a6
+      0x004966  lea      a6
+      0x004af2  lea      a6
+      0x0067bc  lea      a6
+      0x006804  lea      a6
+      0x006918  lea      a6
+      0x00877e  lea      a6
+      0x0092c2  lea      a6
+      0x009e76  lea      a6
+      0x009f80  lea      a6
+      0x00a1b4  lea      a6
+      0x00a1e8  lea      a6
+      0x00a232  lea      a6
+      0x00a2e6  lea      a6
+      0x00a404  lea      a6
+      0x00a4e6  lea      a6
+      0x00a64a  lea      a6
+      0x00a6de  lea      a6
+      0x00a96e  lea      a6
+      0x00a9a2  lea      a6
+      0x00a9f4  lea      a6
+  raw `00 DF F0 xx` histogram (68 hits, 12 distinct 4th bytes):
+      00 DF F0 00  x33   BLTDDAT
+      00 DF F0 02  x1    DMACONR
+      00 DF F0 06  x4    VHPOSR
+      00 DF F0 16  x2    POTGOR
+      00 DF F0 1C  x2    INTENAR
+      00 DF F0 1E  x1    INTREQR
+      00 DF F0 34  x4    POTGO
+      00 DF F0 80  x2    COP1LCH
+      00 DF F0 88  x2    COPJMP1
+      00 DF F0 96  x2    DMACON
+      00 DF F0 9A  x13   INTENA
+      00 DF F0 9C  x2    INTREQ
+
+### _work/unpacked/intro.prg/intro.prg.000000.bin
+  lea $dff000,aN      (4?f9) : 7
+  movea.l #$dff000,aN (2?7c) : 0
+      0x00003e  lea      a6
+      0x000086  lea      a6
+      0x000880  lea      a6
+      0x0009ca  lea      a6
+      0x000bec  lea      a6
+      0x001044  lea      a6
+      0x0014c2  lea      a6
+  raw `00 DF F0 xx` histogram (23 hits, 7 distinct 4th bytes):
+      00 DF F0 00  x7    BLTDDAT
+      00 DF F0 06  x2    VHPOSR
+      00 DF F0 16  x2    POTGOR
+      00 DF F0 34  x2    POTGO
+      00 DF F0 96  x1    DMACON
+      00 DF F0 9A  x8    INTENA
+      00 DF F0 9C  x1    INTREQ
+

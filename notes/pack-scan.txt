@@ -1,0 +1,391 @@
+file               offset kind         packed   unpacked depth  sha1
+1meg.pak                0 RNC1           5532      40064     0  6f5f3aa157d1
+    1meg.pak     1 streams, 5532/5532 bytes covered (100.0%)
+all.all                 0 RNC1           5757      10440     0  b98cafc4cefd
+    all.all      1 streams, 5757/5757 bytes covered (100.0%)
+book.dat                0 RNC1         138332     323074     0  81be1da89828
+book.dat@0         258682 RNC1          12247      48064     1  808fc946dd3d
+book.dat@0         270930 RNC1          12142      40064     1  248654874ee4
+book.dat@0         283072 RNC1           2666      48064     1  3487ea47083a
+    book.dat     4 streams, 138332/138332 bytes covered (100.0%)
+book.pak                0 RNC1           3014      40064     0  64cfc8e6a617
+    book.pak     1 streams, 3014/3014 bytes covered (100.0%)
+boris.spr               0 RNC1          17392      57704     0  3f866eff8ef9
+    boris.spr    1 streams, 17392/17392 bytes covered (100.0%)
+boris2.spr              0 RNC1          23356      57704     0  deafb2c6daf8
+    boris2.spr   1 streams, 23356/23356 bytes covered (100.0%)
+code.prg                0 RNC1          37841      84446     0  957672ee9340
+    code.prg     1 streams, 37841/37841 bytes covered (100.0%)
+copper.prg              0 RNC1            583      26528     0  76fa09e83ce9
+    copper.prg   1 streams, 583/583 bytes covered (100.0%)
+fmem.pak                0 RNC1          17446      25448     0  0b365fa7736e
+fmem.pak@0           9600 RNC1            605       9600     1  b4633fac9134
+fmem.pak@0          10206 RNC1           3045       5600     1  406d0c3f5b06
+fmem.pak@0          13252 RNC1           3179       6120     1  6ba129f316a2
+fmem.pak@0          17776 RNC1           1549       3584     1  26147884cd40
+fmem.pak@0          19326 RNC1            948      13824     1  7c6301e556ef
+fmem.pak@0          20274 RNC1            615       2816     1  e2e9c336e182
+fmem.pak@0          20890 RNC1           1221       9440     1  d49c6051ab89
+fmem.pak@0          22112 RNC1            323       2880     1  55ecb0e6da9f
+fmem.pak@0          22436 RNC1            451       2560     1  2d87cd1ce568
+    fmem.pak     10 streams, 17446/17446 bytes covered (100.0%)
+hand.spr                0 RNC1            374       1038     0  ce3589c33d30
+    hand.spr     1 streams, 374/374 bytes covered (100.0%)
+icons.all               0 RNC1          12181      24820     0  bd98357e8bae
+    icons.all    1 streams, 12181/12181 bytes covered (100.0%)
+icons1.pak              0 RNC1           7604      14040     0  e738734a37dc
+    icons1.pak   1 streams, 7604/7604 bytes covered (100.0%)
+intro.dat               0 RNC1         269774     381970     0  197e4a0fba82
+    intro.dat    1 streams, 269774/269774 bytes covered (100.0%)
+intro.pak               0 RNC1          22696      48064     0  e29c7139e9e5
+    intro.pak    1 streams, 22696/22696 bytes covered (100.0%)
+intro.prg               0 RNC1          29996      37634     0  032ed3f4e4d5
+intro.prg@0          7264 RNC1           5347      10190     1  181405d40e2e
+intro.prg@0         12612 RNC1           5435      10438     1  5a7926747a08
+intro.prg@0         18048 RNC1           5673      10614     1  1ee0bc5d43a4
+intro.prg@0         23722 RNC1           5263      10272     1  c86ba498f277
+    intro.prg    5 streams, 29996/29996 bytes covered (100.0%)
+king.dat                0 RNC1         135927     200796     0  a8c2200c768f
+    king.dat     1 streams, 135927/135927 bytes covered (100.0%)
+king.pak                0 RNC1          23482      48064     0  ba0fcf949d65
+    king.pak     1 streams, 23482/23482 bytes covered (100.0%)
+lang.pak                0 RNC1            502      48064     0  2129741aec59
+    lang.pak     1 streams, 502/502 bytes covered (100.0%)
+logo.pak                0 RNC1           2038      32032     0  f6c5c2582833
+    logo.pak     1 streams, 2038/2038 bytes covered (100.0%)
+menu.dat                0 RNC1           4093      44800     0  843f092e6bcd
+    menu.dat     1 streams, 4093/4093 bytes covered (100.0%)
+part1.dat               0 RNC1         261659     291800     0  958cd2fc0b14
+part1.dat@0             2 RNC1           6476       9006     1  30ac8540cd79
+part1.dat@0@2        4570 RNC1           4436       8098     2  36a0baa46c0d
+part1.dat@0         83402 RNC1          17949      34486     1  6cf6ee5ed95f
+part1.dat@0        101352 RNC1           9680      10774     1  32ba2c0a8727
+part1.dat@0@1013     2656 RNC1           8118      17396     2  90fb93dc1f92
+part1.dat@0        113380 RNC1          38910      64064     1  0cf7b541d69a
+part1.dat@0        152290 RNC1           2967       3734     1  84ce02fcd6b2
+part1.dat@0        155258 RNC1           4689      25106     1  605ecee12451
+part1.dat@0        159948 RNC1           9152      10632     1  b1d4d3503aef
+part1.dat@0@1599     3150 RNC1           7482      14450     2  849b0fbb499b
+part1.dat@0        171398 RNC1          39867      64064     1  e253f763dd11
+part1.dat@0        211266 RNC1           1553       2022     1  faf050708f3a
+part1.dat@0        212820 RNC1           7004      30016     1  c2bf71d24553
+part1.dat@0        219824 RNC1          10432      12590     1  e4102c9acf77
+part1.dat@0@2198     4424 RNC1           8165      14982     2  06e4a5466aea
+part1.dat@0        232138 RNC1          41944      64064     1  80cfa2f99ad2
+part1.dat@0        274082 RNC1           2463       3068     1  be9bd77a4f0b
+part1.dat@0        276546 RNC1          15253      54406     1  7bc60e8c92a1
+    part1.dat    19 streams, 261659/261659 bytes covered (100.0%)
+part10.dat              0 RNC1          66877      67122     0  f7e33b565f9a
+part10.dat@0            2 RNC1           8848      10054     1  bcc4911fda59
+part10.dat@0@2       2516 RNC1           7537      13134     2  a1dde5b0544a
+part10.dat@0        10864 RNC1          36644      64064     1  c06fdf67f965
+part10.dat@0        47508 RNC1           3700       4634     1  1b0c3fdbedda
+part10.dat@0        51208 RNC1          15914      49558     1  271143879f40
+    part10.dat   6 streams, 66877/66877 bytes covered (100.0%)
+part11.dat              0 RNC1         155375     200912     0  f1ce311e489e
+part11.dat@0            2 RNC1          13115      18564     1  63373be4575f
+part11.dat@0@2      10424 RNC1           8139      15332     2  6b818ccb9540
+part11.dat@0       112986 RNC1          35031      86558     1  e310f66b30ce
+part11.dat@0       150210 RNC1          24984      64064     1  868ec7ff66cb
+part11.dat@0       175194 RNC1           4105       5538     1  8940171a30bc
+part11.dat@0       179300 RNC1          21611      57456     1  965d802f44bd
+    part11.dat   7 streams, 155375/155375 bytes covered (100.0%)
+part12.dat              0 RNC1         249670     250432     0  29ea88a9f1b6
+part12.dat@0            2 RNC1           7812       9130     1  f185be7076c7
+part12.dat@0@2       2856 RNC1           6273      11716     2  cf939a04c761
+part12.dat@0        10018 RNC1          33888      64064     1  eef734738525
+part12.dat@0        43906 RNC1           3931       5172     1  ee8b54bee2c4
+part12.dat@0        47838 RNC1           3952       5172     1  2bb0b7cebbf0
+part12.dat@0        51790 RNC1           6452      33326     1  257e56edfeaa
+part12.dat@0        58242 RNC1           5335       6488     1  97baf0d6b2b3
+part12.dat@0@582     2368 RNC1           4119       7160     2  642598924d86
+part12.dat@0        65460 RNC1          35279      64064     1  051a9844c122
+part12.dat@0       100740 RNC1           3113       4282     1  77cc5f44af91
+part12.dat@0       103854 RNC1          15192      48830     1  079c7e6cfe9c
+part12.dat@0       119046 RNC1           9428      10176     1  138b9b293a45
+part12.dat@0@119     1636 RNC1           8539      16538     2  ab11a30a263f
+part12.dat@0       130476 RNC1          35758      64064     1  8161a6be2d54
+part12.dat@0       166234 RNC1           3278       4326     1  82f87933ad84
+part12.dat@0       169512 RNC1           5763      23728     1  d7abbf31efe3
+part12.dat@0       175276 RNC1          13662      15222     1  fa5303db6d13
+part12.dat@0@175     3290 RNC1          11932      22442     2  ef204a08209e
+part12.dat@0       191338 RNC1          37505      64064     1  c6e1ed5f70f7
+part12.dat@0       228844 RNC1          20285      69382     1  d1d07beed240
+part12.dat@0       249130 RNC1           1301       1648     1  9f1a003c742a
+    part12.dat   22 streams, 249670/249670 bytes covered (100.0%)
+part13.dat              0 RNC1         281618     310948     0  04bdd85d09d1
+part13.dat@0            2 RNC1          11619      12798     1  ca10430a65a0
+part13.dat@0@2       2720 RNC1          10077      20456     2  86d1773d175c
+part13.dat@0        14166 RNC1          35437      64064     1  ae0976fa717a
+part13.dat@0        49604 RNC1           4926       6644     1  083f38b95d9f
+part13.dat@0        54530 RNC1           3082       5626     1  22778112de88
+part13.dat@0        57612 RNC1          13701      18594     1  8a6273d892c3
+part13.dat@0@576     7932 RNC1          10662      21656     2  3c8decddfc83
+part13.dat@0       144714 RNC1            123      11968     1  31ac2ee51f28
+part13.dat@0       144838 RNC1          18074      43822     1  a5e1e2d50585
+part13.dat@0       166816 RNC1          14036      16874     1  a6380ded90ad
+part13.dat@0@166     6128 RNC1          10746      24238     2  3cc8237a2c2f
+part13.dat@0       182668 RNC1          20177      64064     1  622a7225d206
+part13.dat@0       202846 RNC1           1282       1762     1  91061d1ca821
+part13.dat@0       204128 RNC1           1292       1762     1  c70ecd8a4237
+part13.dat@0       205420 RNC1          12986      31860     1  fe43fd1240be
+part13.dat@0       218406 RNC1            563       2304     1  267519302af5
+part13.dat@0       220954 RNC1           2603      32000     1  64fb6b3cf81e
+part13.dat@0       223558 RNC1            975       8000     1  b8b131b1a434
+part13.dat@0       224534 RNC1           7910       8810     1  96bb88086a62
+part13.dat@0@224     2174 RNC1           6636      12856     2  83200c644680
+part13.dat@0       234610 RNC1          37919      64064     1  17566954f5a1
+part13.dat@0       272530 RNC1            676        936     1  efee1546551f
+part13.dat@0       273206 RNC1           3078       7540     1  4084f3046493
+part13.dat@0       276284 RNC1            557        844     1  8db1f565a43a
+part13.dat@0       279446 RNC1          13944      64064     1  429bf3f3dc7a
+part13.dat@0       293390 RNC1          13574      20068     1  fe0029678902
+part13.dat@0       306964 RNC1           3983       6654     1  089b65afbf44
+    part13.dat   28 streams, 281618/281618 bytes covered (100.0%)
+part14.dat              0 RNC1         277394     278642     0  2540e862447c
+part14.dat@0            2 RNC1          13043      15694     1  c0445900566e
+part14.dat@0@2       5842 RNC1           9852      21936     2  06b7ae28eaee
+part14.dat@0        14880 RNC1          16672      64064     1  68236925ab22
+part14.dat@0        31552 RNC1            508        708     1  4aee9dc896f0
+part14.dat@0        32060 RNC1           5244       9412     1  d6ba8f782ee3
+part14.dat@0        37304 RNC1           7508      13754     1  6dd6341af20e
+part14.dat@0        44812 RNC1           8894      35360     1  f6de9763c846
+part14.dat@0        53706 RNC1           6095       8320     1  50fc41b5d3c5
+part14.dat@0        59802 RNC1          41076      72000     1  3125b4182945
+part14.dat@0       100878 RNC1           6343       8340     1  44437a2f71a8
+part14.dat@0@100     3540 RNC1           4411       9080     2  b4c0cbb84d71
+part14.dat@0       109666 RNC1          31034      64064     1  13d9c7dfd1ad
+part14.dat@0       140700 RNC1           5239       9150     1  419aa5fb3876
+part14.dat@0       148468 RNC1          34366      64064     1  13c5926e74ae
+part14.dat@0       182834 RNC1           3255       4808     1  6db65ca93c97
+part14.dat@0       186090 RNC1           5355      12656     1  c633d2104a9c
+part14.dat@0       191446 RNC1           6030       6414     1  a694c87faa69
+part14.dat@0@191      904 RNC1           5510       9746     2  151f051a26d3
+part14.dat@0       199806 RNC1          22508      48064     1  300ae57aea36
+part14.dat@0       222314 RNC1           2688       3768     1  4dba44e31674
+part14.dat@0       225002 RNC1           4216       5436     1  de392ca6d262
+part14.dat@0@225     2354 RNC1           3082       5672     2  b45b31fc5080
+part14.dat@0       231088 RNC1          28175      64064     1  e9b911cebb27
+part14.dat@0       259264 RNC1          19378      51658     1  b59de10bfb25
+    part14.dat   25 streams, 277394/277394 bytes covered (100.0%)
+part15.dat              0 RNC1         142080     142416     0  d00262c6f5b4
+part15.dat@0            2 RNC1           5468       6574     1  4f0abb69da6f
+part15.dat@0@2       2458 RNC1           4115       7390     2  fb364bf2f418
+part15.dat@0         7052 RNC1          40134      64064     1  9376ccb3a622
+part15.dat@0        47186 RNC1          10045      15240     1  3c5b4a33fb74
+part15.dat@0        57232 RNC1          12772      36726     1  f8775f385a5c
+part15.dat@0        70004 RNC1           7509       8858     1  ad8a8c30ea53
+part15.dat@0@700     3108 RNC1           5749      10318     2  51b61172731e
+part15.dat@0        79670 RNC1          40754      64064     1  290e950bf052
+part15.dat@0       120424 RNC1           5794      12786     1  a3d86023530a
+part15.dat@0       126218 RNC1          16197      29916     1  bbab726dc802
+    part15.dat   11 streams, 142080/142080 bytes covered (100.0%)
+part16.dat              0 RNC1          23598      24328     0  012a2b69a387
+part16.dat@0            2 RNC1           1913       2126     1  9bfe515b4cbb
+part16.dat@0@2        732 RNC1           1393       2234     2  ce653fb3b2cc
+part16.dat@0         4956 RNC1          15823      64064     1  f63d46f23995
+part16.dat@0        20780 RNC1           3548       6194     1  f4d96b6589c8
+    part16.dat   5 streams, 23598/23598 bytes covered (100.0%)
+part17.dat              0 RNC1          80824      81290     0  a819f3160cb6
+part17.dat@0            2 RNC1            246        394     1  dd19d15d76dc
+part17.dat@0         3428 RNC1          28164      48064     1  b41dcfe4a3b2
+part17.dat@0        31592 RNC1          46879      90780     1  73b0b1e0289e
+part17.dat@0        78472 RNC1           2818       5776     1  cd494c3d6f33
+    part17.dat   5 streams, 80824/80824 bytes covered (100.0%)
+part18.dat              0 RNC1          58806      59236     0  8085aa66e048
+part18.dat@0            2 RNC1           7157       7488     1  e2edee1959b3
+part18.dat@0@2        806 RNC1           6682      12320     2  f8874240b8da
+part18.dat@0         9836 RNC1          34182      48064     1  9baf0e989be9
+part18.dat@0        44018 RNC1           7740      11648     1  1301cc6e5dd2
+part18.dat@0        51758 RNC1           7478      24624     1  a076b264f75e
+    part18.dat   6 streams, 58806/58806 bytes covered (100.0%)
+part19.dat              0 RNC1          20160      20930     0  a37b5ed6cec0
+part19.dat@0            2 RNC1            366        482     1  12558710f00c
+part19.dat@0@2        336 RNC1            146        200     2  b33c8f7ed813
+part19.dat@0         3592 RNC1          17337      48064     1  4cc32028e635
+    part19.dat   4 streams, 20160/20160 bytes covered (100.0%)
+part2.dat               0 RNC1         233642     234682     0  d674394d5d00
+part2.dat@0             2 RNC1          16251      18084     1  d5fb4a21c964
+part2.dat@0@2        4048 RNC1          14036      27306     2  87776b83b44f
+part2.dat@0         18410 RNC1          20753      64064     1  fa28cdd3aa3e
+part2.dat@0         39164 RNC1           2769       3592     1  22b30f40d053
+part2.dat@0         41934 RNC1          16083      62050     1  a2c5dca438d0
+part2.dat@0         58018 RNC1           6590       7712     1  381524ffc240
+part2.dat@0@5801     2508 RNC1           5203      10942     2  a7a9b5f877c8
+part2.dat@0         66456 RNC1          13852      64064     1  7f1f888be391
+part2.dat@0         80308 RNC1            952       1484     1  a327de77da3a
+part2.dat@0         81260 RNC1           6029      13726     1  ae9bb12d7eeb
+part2.dat@0         87290 RNC1          35698      87024     1  006f7ee78936
+part2.dat@0        122988 RNC1           3790       5194     1  8d4ec8e9df8c
+part2.dat@0@1229     2886 RNC1           2307       3580     2  c5abde63bf9f
+part2.dat@0        128600 RNC1          36098      64064     1  525d87bc3633
+part2.dat@0        164698 RNC1            491        706     1  74ea53d1393d
+part2.dat@0        165190 RNC1          20674      51558     1  9994b23a311a
+part2.dat@0        185864 RNC1           3025       3504     1  209c9ce30d6a
+part2.dat@0@1858      968 RNC1           2535       4136     2  d8f7ee92a37c
+part2.dat@0        190784 RNC1          36884      48064     1  741286f4c72a
+part2.dat@0        227668 RNC1           5607      14484     1  09824bb297c7
+part2.dat@0        233276 RNC1           1405       2656     1  82f2fef2c16c
+    part2.dat    22 streams, 233642/233642 bytes covered (100.0%)
+part3.dat               0 RNC1         217532     218980     0  4c194c3f199b
+part3.dat@0             2 RNC1          12904      15680     1  5302eaad7c77
+part3.dat@0@2        6010 RNC1           9669      22130     2  869762bae247
+part3.dat@0         14740 RNC1          16672      64064     1  68236925ab22
+part3.dat@0         31412 RNC1            508        708     1  4aee9dc896f0
+part3.dat@0         31920 RNC1          10098      17546     1  35ec45857cb1
+part3.dat@0         42018 RNC1           8894      35360     1  f6de9763c846
+part3.dat@0         50912 RNC1           6095       8320     1  50fc41b5d3c5
+part3.dat@0         57008 RNC1          41076      72000     1  3125b4182945
+part3.dat@0         98084 RNC1           6203       7056     1  4401096a7558
+part3.dat@0@9808     2026 RNC1           5029       8870     2  b6f5ceb45519
+part3.dat@0        107314 RNC1          32838      48064     1  6ebfc1e31c1e
+part3.dat@0        140152 RNC1           6619       9422     1  3030e6a90598
+part3.dat@0        146772 RNC1           3337       9528     1  7e7cd163eea7
+part3.dat@0        150110 RNC1            866       1314     1  0aa5e41d9e78
+part3.dat@0        152400 RNC1          10234      64064     1  3402b9266408
+part3.dat@0        162634 RNC1           4667       6690     1  9f0b46609e44
+part3.dat@0        167302 RNC1           3624       9990     1  86a96159db86
+part3.dat@0        170926 RNC1           1795       1874     1  703c22240000
+part3.dat@0@1709      282 RNC1           1591       2510     2  2d035e5f362a
+part3.dat@0        175524 RNC1          42382      48064     1  255ed70d3be9
+part3.dat@0        217906 RNC1           1074       2176     1  a6f839d57724
+    part3.dat    22 streams, 217532/217532 bytes covered (100.0%)
+part4.dat               0 RNC1         274910     276070     0  44697e50a9b7
+part4.dat@0             2 RNC1          34209      39432     1  ab9e1961d9a4
+part4.dat@0@2       10612 RNC1          28819      65274     2  a7cd848b2926
+part4.dat@0         36490 RNC1          16967      64064     1  f315879bdd9f
+part4.dat@0         53458 RNC1           1294       2108     1  852a15b7694e
+part4.dat@0         54752 RNC1           9127      12000     1  a07cf0258fb9
+part4.dat@0         63880 RNC1          14898      37794     1  8bdd1606071f
+part4.dat@0         78778 RNC1          11852      31450     1  c6aa03612e10
+part4.dat@0         90630 RNC1           3096       6706     1  de29e5f43e41
+part4.dat@0         93726 RNC1           3508       9216     1  88a5575e9305
+part4.dat@0         97234 RNC1           8055      22160     1  b5efcf1a196d
+part4.dat@0        108216 RNC1          35553      64064     1  484d96e6739d
+part4.dat@0        143770 RNC1           8648      10928     1  2226ac9cb485
+part4.dat@0@1437     4280 RNC1           6647      12120     2  1e254f70a3f3
+part4.dat@0        155552 RNC1          37801      64064     1  eee6b16f2be2
+part4.dat@0        193354 RNC1           3782       4908     1  c7b1c3fb16b1
+part4.dat@0        197136 RNC1           3791       4908     1  d735cffe10f8
+part4.dat@0        200928 RNC1          13545      37308     1  20ef1f0cf9e7
+part4.dat@0        214474 RNC1          14531      16712     1  29d85c90453c
+part4.dat@0@2144     4770 RNC1          11941      23496     2  5d7b079c5c2b
+part4.dat@0        230922 RNC1          37411      64064     1  2decf8f15ff4
+part4.dat@0        268334 RNC1           1314       1582     1  c61870af3821
+part4.dat@0        269648 RNC1           6421      21002     1  584661619d03
+    part4.dat    23 streams, 274910/274910 bytes covered (100.0%)
+part5.dat               0 RNC1         177862     178494     0  8032e3377705
+part5.dat@0             2 RNC1          13293      15458     1  41e2315e4c3b
+part5.dat@0@2        4416 RNC1          11041      22400     2  5661fd9842cb
+part5.dat@0         15646 RNC1          37619      64064     1  5dbf4ab543e3
+part5.dat@0         53266 RNC1           6961       9416     1  8314f38a7e54
+part5.dat@0         62652 RNC1          36982      64064     1  3d987aa7e00b
+part5.dat@0         99634 RNC1           5586       7492     1  b08ea0a49db5
+part5.dat@0        105220 RNC1          10089      35142     1  b10e6f69c9c8
+part5.dat@0        115310 RNC1           5478       8336     1  9793b49df0a7
+part5.dat@0        120788 RNC1           5300      18950     1  b0880914d21e
+part5.dat@0        126088 RNC1          13648      17274     1  ddc1f90e99bb
+part5.dat@0@1260     7752 RNC1           9521      18060     2  701cffc04e3c
+part5.dat@0        141458 RNC1          16460      64064     1  65dffe445d22
+part5.dat@0        157918 RNC1           5321       7350     1  573892c4c379
+part5.dat@0        163240 RNC1           9156      24764     1  c8be57d0cf29
+part5.dat@0        172396 RNC1            132        960     1  ef18e4214bf1
+part5.dat@0        172528 RNC1            165        960     1  bd6ca664de0c
+part5.dat@0        172694 RNC1            176        960     1  659ecc0ded77
+part5.dat@0        172870 RNC1            147        960     1  4d6439788fab
+part5.dat@0        173018 RNC1            142        960     1  9907021f453f
+part5.dat@0        173160 RNC1           2582      32000     1  025b7690ced7
+part5.dat@0        175742 RNC1            975       8000     1  b8b131b1a434
+part5.dat@0        176718 RNC1           1775      32000     1  da06b8afc59b
+    part5.dat    23 streams, 177862/177862 bytes covered (100.0%)
+part6.dat               0 RNC1          56186      56724     0  26743aa83ad0
+part6.dat@0             2 RNC1           5999       7312     1  5adc2b436f44
+part6.dat@0@2        2790 RNC1           4508       8272     2  39001c809471
+part6.dat@0          7408 RNC1          15449      64064     1  9df1186215dd
+part6.dat@0         22858 RNC1            506       1042     1  c47e9d5369bd
+part6.dat@0         24994 RNC1          23695      64064     1  02e680fc679a
+part6.dat@0         48690 RNC1            639        868     1  9945e9ca98ce
+part6.dat@0         49330 RNC1           7394      33426     1  f9de8865610a
+    part6.dat    8 streams, 56186/56186 bytes covered (100.0%)
+part7.dat               0 RNC1         139761     247256     0  20bca367578b
+part7.dat@0             2 RNC1           3077       4466     1  38beb7f91e71
+part7.dat@0@2        3568 RNC1            898       1346     2  d70c0acb53b9
+part7.dat@0          3568 RNC1           9248      17280     1  d30a947900e9
+part7.dat@0        227856 RNC1          19399      57088     1  7a0bd6bcc412
+    part7.dat    5 streams, 139761/139761 bytes covered (100.0%)
+part8.dat               0 RNC1         160743     164962     0  05f81688004e
+part8.dat@0             2 RNC1           2655       3146     1  a29badc8e2bc
+part8.dat@0@2        1288 RNC1           1858       3124     2  daa6fa6da2ff
+part8.dat@0          4424 RNC1          36521      64064     1  28c99488e13d
+part8.dat@0         40946 RNC1           1615       3310     1  ac3a870fce7c
+part8.dat@0         42562 RNC1          13699      21286     1  0d8b7f55acb9
+part8.dat@0         56262 RNC1           6483       8118     1  c91c8ed9a191
+part8.dat@0@5626     3390 RNC1           4727       8526     2  45a5d426cc0e
+part8.dat@0         65196 RNC1          37239      64064     1  783efa775609
+part8.dat@0        102436 RNC1           2453       3058     1  3af7ed282dbe
+part8.dat@0        104890 RNC1           5221      13038     1  32da70c25176
+part8.dat@0        110112 RNC1           4809       5880     1  0dc8bc389226
+part8.dat@0@1101     2028 RNC1           3852       8798     2  bfdc19b1f7f1
+part8.dat@0        117124 RNC1          35415      64064     1  56fb9c287c9b
+part8.dat@0        152540 RNC1           6560       8778     1  84f2f0c0310b
+    part8.dat    15 streams, 160743/160743 bytes covered (100.0%)
+part9.dat               0 RNC1         288510     289522     0  256945739f78
+part9.dat@0             2 RNC1          11632      12902     1  bf2bc7d9748c
+part9.dat@0@2        2628 RNC1          10274      20048     2  91f721552040
+part9.dat@0         14054 RNC1          37947      64064     1  172bcc6396dc
+part9.dat@0         52002 RNC1          11829      15198     1  539574a99ac2
+part9.dat@0         63832 RNC1          13386      36580     1  07a134f13722
+part9.dat@0         77218 RNC1          10749      12238     1  3087efaf814b
+part9.dat@0@7721     2996 RNC1           9242      17232     2  169e32a56542
+part9.dat@0         90074 RNC1          37412      64064     1  f829ec39d14b
+part9.dat@0        127486 RNC1           4811       6270     1  d79c4ff7138c
+part9.dat@0        132298 RNC1           5649      17740     1  87b1b3b64c6b
+part9.dat@0        137948 RNC1          10008      11206     1  fd4456a7a7cd
+part9.dat@0@1379     2590 RNC1           8615      15970     2  cc872428c022
+part9.dat@0        149800 RNC1          38259      64064     1  489736285e19
+part9.dat@0        188060 RNC1           3663       4606     1  73c12786a3f2
+part9.dat@0        191724 RNC1           7886      22218     1  d20f4c026b40
+part9.dat@0        199610 RNC1           4945       6010     1  19f8905f7e7e
+part9.dat@0@1996     2254 RNC1           3756       6446     2  f1be66a25ee6
+part9.dat@0        206616 RNC1          36376      64064     1  1fd158a66495
+part9.dat@0        242992 RNC1           2483       3432     1  4ac08bf9a16e
+part9.dat@0        245476 RNC1          10359      34256     1  a1c242a21807
+part9.dat@0        257142 RNC1           7438      48064     1  320186277f1b
+part9.dat@0        264580 RNC1          24942      36340     1  4c9eec9d61b7
+    part9.dat    23 streams, 288510/288510 bytes covered (100.0%)
+scene10.dat             0 RNC1           9481      12138     0  c999f90f9e81
+scene10.dat@0        5146 RNC1           6992      12486     1  cfb7b8fcec25
+scene10.dat         11252 RNC1          31085      64064     0  d8c43dd71dfe
+scene10.dat         42338 RNC1          27855      64102     0  e04eb1a27ffd
+    scene10.dat  4 streams, 68421/70194 bytes covered (97.5%)
+scene11.dat             0 RNC1          10218      13154     0  76a779a892cf
+scene11.dat@0        5888 RNC1           7265      12842     1  373328a50f56
+scene11.dat         11620 RNC1          28125      64064     0  04875d2fb28a
+scene11.dat         39746 RNC1           7412       8922     0  f178e08fe8b9
+scene11.dat         47158 RNC1          25853      54494     0  4a3cb76bf777
+    scene11.dat  5 streams, 71608/73012 bytes covered (98.1%)
+scene37.dat             0 RNC1            516        732     0  5b216f6942af
+scene37.dat          3176 RNC1          18400      64064     0  a930c30e3cb9
+scene37.dat         21576 RNC1          13906      22756     0  49eafe1583c6
+    scene37.dat  3 streams, 32822/35482 bytes covered (92.5%)
+scene38.dat             0 RNC1            596        964     0  0cb4840afe89
+scene38.dat          3756 RNC1          29598      48064     0  4da07c3189d3
+scene38.dat         33354 RNC1           2779       4846     0  ad37ed1d534a
+    scene38.dat  3 streams, 32973/36134 bytes covered (91.3%)
+scene39.dat             0 RNC1           1047       1180     0  9357bd3da9b5
+scene39.dat@0         354 RNC1            826       1258     1  f89b6ab4ec76
+scene39.dat          3044 RNC1          42728      48064     0  cbfce8dfd05a
+    scene39.dat  3 streams, 43775/45772 bytes covered (95.6%)
+scene51.dat             0 RNC1          16377      17638     0  1dc4df8d5f25
+scene51.dat@0        3060 RNC1          14577      30254     1  6f6d74ff9f4f
+scene51.dat         18946 RNC1          34551      64064     0  ef7dd7dd756a
+scene51.dat         53498 RNC1           3177       4838     0  9a371b1adecf
+scene51.dat         56676 RNC1           7738      27260     0  3c819bc4e1b4
+    scene51.dat  5 streams, 61843/64414 bytes covered (96.0%)
+scene56.dat             0 RNC1            197        304     0  a501cf20d4b1
+scene56.dat          2098 RNC1          30882      48064     0  13c076ce9ec2
+scene56.dat         32980 RNC1          11893      20514     0  8d2d36b9e6ef
+    scene56.dat  3 streams, 42972/44874 bytes covered (95.8%)
+title.np                0 RNC1          44855      68810     0  be2d327a49e9
+    title.np     1 streams, 44855/44855 bytes covered (100.0%)
+total unpacked bytes: 12353448

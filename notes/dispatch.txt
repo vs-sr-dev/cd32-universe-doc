@@ -1,0 +1,18 @@
+lea@     jump@    kind An  Dn  table@   opcodes
+00009ed6 00009ee4 jsr  a6  d0  00009eea 16
+
+=== every run of >=6 consecutive bra.w, found without reference to
+    the code that jumps into it ===
+  table 00004122   41 entries   40 distinct handlers
+  table 00009eea   16 entries   16 distinct handlers
+
+dispatch tables: 1
+opcodes total  : 16
+table 00009eea: 16 entries, 16 distinct handlers
+lea@     jump@    kind An  Dn  table@   opcodes
+
+=== every run of >=6 consecutive bra.w, found without reference to
+    the code that jumps into it ===
+
+dispatch tables: 0
+opcodes total  : 0

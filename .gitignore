@@ -1,0 +1,31 @@
+# Working directory: extracted and unpacked game data. Never committed.
+_work/
+__pycache__/
+*.pyc
+
+# The disc image itself and anything ripped from it.
+*.iso
+*.bin
+*.cue
+*.wav
+*.mp3
+*.flac
+*.adf
+*.dms
+
+# Rendered assets. The tools reproduce them; the repository does not carry them.
+*.png
+*.gif
+*.jpg
+*.jpeg
+*.bmp
+*.iff
+*.ilbm
+*.lbm
+*.raw
+*.pak
+*.spr
+*.np
+*.dat
+*.prg
+*.all

@@ -1,0 +1,656 @@
+file           depth   offset    packed  unpacked  ratio
+1meg.pak           0        0      5532     40064   7.24x
+  1meg.pak      1 streams total, depth 0 covers 5532/5532 bytes (100.0%)
+all.all            0        0      5757     10440   1.81x
+  all.all       1 streams total, depth 0 covers 5757/5757 bytes (100.0%)
+book.dat           0        0    138332    323074   2.34x
+                   1   258682     12247     48064   3.92x
+                   1   270930     12142     40064   3.30x
+                   1   283072      2666     48064  18.03x
+  book.dat      4 streams total, depth 0 covers 138332/138332 bytes (100.0%)
+  GAP book.dat/0 depth 1  off       0  258682 bytes  first16 53545250002200000000000000000000
+  GAP book.dat/0 depth 1  off  270929       1 bytes  first16 00
+  GAP book.dat/0 depth 1  off  285738   37336 bytes  first16 53545250002d00000000000000000000
+book.pak           0        0      3014     40064  13.29x
+  book.pak      1 streams total, depth 0 covers 3014/3014 bytes (100.0%)
+boris.spr          0        0     17392     57704   3.32x
+  boris.spr     1 streams total, depth 0 covers 17392/17392 bytes (100.0%)
+boris2.spr         0        0     23356     57704   2.47x
+  boris2.spr    1 streams total, depth 0 covers 23356/23356 bytes (100.0%)
+code.prg           0        0     37841     84446   2.23x
+  code.prg      1 streams total, depth 0 covers 37841/37841 bytes (100.0%)
+copper.prg         0        0       583     26528  45.50x
+  copper.prg    1 streams total, depth 0 covers 583/583 bytes (100.0%)
+fmem.pak           0        0     17446     25448   1.46x
+                   1     9600       605      9600  15.87x
+                   1    10206      3045      5600   1.84x
+                   1    13252      3179      6120   1.93x
+                   1    17776      1549      3584   2.31x
+                   1    19326       948     13824  14.58x
+                   1    20274       615      2816   4.58x
+                   1    20890      1221      9440   7.73x
+                   1    22112       323      2880   8.92x
+                   1    22436       451      2560   5.68x
+  fmem.pak     10 streams total, depth 0 covers 17446/17446 bytes (100.0%)
+  GAP fmem.pak/0 depth 1  off       0    9600 bytes  first16 fa7e15fdb0613effffffffffffffffff
+  GAP fmem.pak/0 depth 1  off   10205       1 bytes  first16 00
+  GAP fmem.pak/0 depth 1  off   13251       1 bytes  first16 00
+  GAP fmem.pak/0 depth 1  off   16431    1345 bytes  first16 0000030f1f3f3fffff030c1020404080
+  GAP fmem.pak/0 depth 1  off   19325       1 bytes  first16 00
+  GAP fmem.pak/0 depth 1  off   20889       1 bytes  first16 00
+  GAP fmem.pak/0 depth 1  off   22111       1 bytes  first16 00
+  GAP fmem.pak/0 depth 1  off   22435       1 bytes  first16 00
+  GAP fmem.pak/0 depth 1  off   22887    2561 bytes  first16 00fffffffefffe8001fbde8421fe7e81
+hand.spr           0        0       374      1038   2.78x
+  hand.spr      1 streams total, depth 0 covers 374/374 bytes (100.0%)
+icons.all          0        0     12181     24820   2.04x
+  icons.all     1 streams total, depth 0 covers 12181/12181 bytes (100.0%)
+icons1.pak         0        0      7604     14040   1.85x
+  icons1.pak    1 streams total, depth 0 covers 7604/7604 bytes (100.0%)
+intro.dat          0        0    269774    381970   1.42x
+  intro.dat     1 streams total, depth 0 covers 269774/269774 bytes (100.0%)
+intro.pak          0        0     22696     48064   2.12x
+  intro.pak     1 streams total, depth 0 covers 22696/22696 bytes (100.0%)
+intro.prg          0        0     29996     37634   1.25x
+                   1     7264      5347     10190   1.91x
+                   1    12612      5435     10438   1.92x
+                   1    18048      5673     10614   1.87x
+                   1    23722      5263     10272   1.95x
+  intro.prg     5 streams total, depth 0 covers 29996/29996 bytes (100.0%)
+  GAP intro.prg/ depth 1  off       0    7264 bytes  first16 4df90018000042962d7c002000000004
+  GAP intro.prg/ depth 1  off   12611       1 bytes  first16 00
+  GAP intro.prg/ depth 1  off   18047       1 bytes  first16 00
+  GAP intro.prg/ depth 1  off   23721       1 bytes  first16 00
+  GAP intro.prg/ depth 1  off   28985    8649 bytes  first16 00000000000000000000000000000000
+king.dat           0        0    135927    200796   1.48x
+  king.dat      1 streams total, depth 0 covers 135927/135927 bytes (100.0%)
+king.pak           0        0     23482     48064   2.05x
+  king.pak      1 streams total, depth 0 covers 23482/23482 bytes (100.0%)
+lang.pak           0        0       502     48064  95.75x
+  lang.pak      1 streams total, depth 0 covers 502/502 bytes (100.0%)
+logo.pak           0        0      2038     32032  15.72x
+  logo.pak      1 streams total, depth 0 covers 2038/2038 bytes (100.0%)
+menu.dat           0        0      4093     44800  10.95x
+  menu.dat      1 streams total, depth 0 covers 4093/4093 bytes (100.0%)
+part1.dat          0        0    261659    291800   1.12x
+                   1        2      6476      9006   1.39x
+                   2     4570      4436      8098   1.83x
+                   1    83402     17949     34486   1.92x
+                   1   101352      9680     10774   1.11x
+                   2     2656      8118     17396   2.14x
+                   1   113380     38910     64064   1.65x
+                   1   152290      2967      3734   1.26x
+                   1   155258      4689     25106   5.35x
+                   1   159948      9152     10632   1.16x
+                   2     3150      7482     14450   1.93x
+                   1   171398     39867     64064   1.61x
+                   1   211266      1553      2022   1.30x
+                   1   212820      7004     30016   4.29x
+                   1   219824     10432     12590   1.21x
+                   2     4424      8165     14982   1.83x
+                   1   232138     41944     64064   1.53x
+                   1   274082      2463      3068   1.25x
+                   1   276546     15253     54406   3.57x
+  part1.dat    19 streams total, depth 0 covers 261659/261659 bytes (100.0%)
+  GAP part1.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part1.dat/ depth 2  off       0    4570 bytes  first16 000000000000000000012c7c0000071c
+  GAP part1.dat/ depth 1  off    6478   76924 bytes  first16 00020058004700460057006900350235
+  GAP part1.dat/ depth 1  off  101351       1 bytes  first16 00
+  GAP part1.dat/ depth 2  off       0    2656 bytes  first16 000000000000a12a0000acc20000092c
+  GAP part1.dat/ depth 1  off  111032    2348 bytes  first16 00660077005500670045046800460076
+  GAP part1.dat/ depth 1  off  155257       1 bytes  first16 00
+  GAP part1.dat/ depth 1  off  159947       1 bytes  first16 00
+  GAP part1.dat/ depth 2  off       0    3150 bytes  first16 000000000000a4b60000aac8000008fa
+  GAP part1.dat/ depth 1  off  169100    2298 bytes  first16 00650098007700760010005500880012
+  GAP part1.dat/ depth 1  off  211265       1 bytes  first16 00
+  GAP part1.dat/ depth 1  off  212819       1 bytes  first16 00
+  GAP part1.dat/ depth 2  off       0    4424 bytes  first16 000000000000ab320000b4d20000075a
+  GAP part1.dat/ depth 2  off   12589       1 bytes  first16 00
+  GAP part1.dat/ depth 1  off  230256    1882 bytes  first16 05770056002400460045029a03770578
+  GAP part1.dat/ depth 1  off  276545       1 bytes  first16 00
+  GAP part1.dat/ depth 1  off  291799       1 bytes  first16 00
+part10.dat         0        0     66877     67122   1.00x
+                   1        2      8848     10054   1.14x
+                   2     2516      7537     13134   1.74x
+                   1    10864     36644     64064   1.75x
+                   1    47508      3700      4634   1.25x
+                   1    51208     15914     49558   3.11x
+  part10.dat    6 streams total, depth 0 covers 66877/66877 bytes (100.0%)
+  GAP part10.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part10.dat depth 2  off       0    2516 bytes  first16 00000000000097020000a576000007de
+  GAP part10.dat depth 2  off   10053       1 bytes  first16 00
+  GAP part10.dat depth 1  off    8850    2014 bytes  first16 0289055a0449065a0549049a0089076a
+part11.dat         0        0    155375    200912   1.29x
+                   1        2     13115     18564   1.42x
+                   2    10424      8139     15332   1.88x
+                   1   112986     35031     86558   2.47x
+                   1   150210     24984     64064   2.56x
+                   1   175194      4105      5538   1.35x
+                   1   179300     21611     57456   2.66x
+  part11.dat    7 streams total, depth 0 covers 155375/155375 bytes (100.0%)
+  GAP part11.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part11.dat depth 2  off       0   10424 bytes  first16 00000000000000000001861c0000092c
+  GAP part11.dat depth 2  off   18563       1 bytes  first16 00
+  GAP part11.dat depth 1  off   13117   99869 bytes  first16 00048903670478037803770256058905
+  GAP part11.dat depth 1  off  148017    2193 bytes  first16 00000302120489037800220466038903
+  GAP part11.dat depth 1  off  179299       1 bytes  first16 00
+  GAP part11.dat depth 1  off  200911       1 bytes  first16 00
+part12.dat         0        0    249670    250432   1.00x
+                   1        2      7812      9130   1.17x
+                   2     2856      6273     11716   1.87x
+                   1    10018     33888     64064   1.89x
+                   1    43906      3931      5172   1.32x
+                   1    47838      3952      5172   1.31x
+                   1    51790      6452     33326   5.17x
+                   1    58242      5335      6488   1.22x
+                   2     2368      4119      7160   1.74x
+                   1    65460     35279     64064   1.82x
+                   1   100740      3113      4282   1.38x
+                   1   103854     15192     48830   3.21x
+                   1   119046      9428     10176   1.08x
+                   2     1636      8539     16538   1.94x
+                   1   130476     35758     64064   1.79x
+                   1   166234      3278      4326   1.32x
+                   1   169512      5763     23728   4.12x
+                   1   175276     13662     15222   1.11x
+                   2     3290     11932     22442   1.88x
+                   1   191338     37505     64064   1.71x
+                   1   228844     20285     69382   3.42x
+                   1   249130      1301      1648   1.27x
+  part12.dat   22 streams total, depth 0 covers 249670/249670 bytes (100.0%)
+  GAP part12.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part12.dat depth 2  off       0    2856 bytes  first16 0000000000008cfc0000abc80000089c
+  GAP part12.dat depth 2  off    9129       1 bytes  first16 00
+  GAP part12.dat depth 1  off    7814    2204 bytes  first16 05bc0068000300570508093906ab0035
+  GAP part12.dat depth 1  off   47837       1 bytes  first16 00
+  GAP part12.dat depth 2  off       0    2368 bytes  first16 000000000000912a00009d540000075a
+  GAP part12.dat depth 2  off    6487       1 bytes  first16 00
+  GAP part12.dat depth 1  off   63577    1883 bytes  first16 000fd309800cb0003500560467087006
+  GAP part12.dat depth 1  off  100739       1 bytes  first16 00
+  GAP part12.dat depth 1  off  103853       1 bytes  first16 00
+  GAP part12.dat depth 2  off       0    1636 bytes  first16 00000000000093800000a04e000007d2
+  GAP part12.dat depth 2  off   10175       1 bytes  first16 00
+  GAP part12.dat depth 1  off  128474    2002 bytes  first16 08380949061800450950060707070a59
+  GAP part12.dat depth 1  off  175275       1 bytes  first16 00
+  GAP part12.dat depth 2  off       0    3290 bytes  first16 000000000000eb2000009be200000960
+  GAP part12.dat depth 1  off  188938    2400 bytes  first16 04070507087009820607076007170860
+  GAP part12.dat depth 1  off  228843       1 bytes  first16 00
+  GAP part12.dat depth 1  off  249129       1 bytes  first16 00
+  GAP part12.dat depth 1  off  250431       1 bytes  first16 00
+part13.dat         0        0    281618    310948   1.10x
+                   1        2     11619     12798   1.10x
+                   2     2720     10077     20456   2.03x
+                   1    14166     35437     64064   1.81x
+                   1    49604      4926      6644   1.35x
+                   1    54530      3082      5626   1.83x
+                   1    57612     13701     18594   1.36x
+                   2     7932     10662     21656   2.03x
+                   1   144714       123     11968  97.30x
+                   1   144838     18074     43822   2.42x
+                   1   166816     14036     16874   1.20x
+                   2     6128     10746     24238   2.26x
+                   1   182668     20177     64064   3.18x
+                   1   202846      1282      1762   1.37x
+                   1   204128      1292      1762   1.36x
+                   1   205420     12986     31860   2.45x
+                   1   218406       563      2304   4.09x
+                   1   220954      2603     32000  12.29x
+                   1   223558       975      8000   8.21x
+                   1   224534      7910      8810   1.11x
+                   2     2174      6636     12856   1.94x
+                   1   234610     37919     64064   1.69x
+                   1   272530       676       936   1.38x
+                   1   273206      3078      7540   2.45x
+                   1   276284       557       844   1.52x
+                   1   279446     13944     64064   4.59x
+                   1   293390     13574     20068   1.48x
+                   1   306964      3983      6654   1.67x
+  part13.dat   28 streams total, depth 0 covers 281618/281618 bytes (100.0%)
+  GAP part13.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part13.dat depth 2  off       0    2720 bytes  first16 000000000000945e0000a79c000009f0
+  GAP part13.dat depth 2  off   12797       1 bytes  first16 00
+  GAP part13.dat depth 1  off   11621    2545 bytes  first16 000d90045503440456023406660fc505
+  GAP part13.dat depth 1  off   49603       1 bytes  first16 00
+  GAP part13.dat depth 2  off       0    7932 bytes  first16 000000000000000000011f3400000638
+  GAP part13.dat depth 1  off   71313   73401 bytes  first16 00066607770877098708760887088805
+  GAP part13.dat depth 1  off  144837       1 bytes  first16 00
+  GAP part13.dat depth 1  off  162912    3904 bytes  first16 0014000c000000080000000000000000
+  GAP part13.dat depth 2  off       0    6128 bytes  first16 00000000000055ea00005ff800000718
+  GAP part13.dat depth 1  off  180852    1816 bytes  first16 00000000000000000000000000000000
+  GAP part13.dat depth 1  off  202845       1 bytes  first16 00
+  GAP part13.dat depth 1  off  218969    1985 bytes  first16 000014000c00000008010202020d0202
+  GAP part13.dat depth 1  off  223557       1 bytes  first16 00
+  GAP part13.dat depth 1  off  224533       1 bytes  first16 00
+  GAP part13.dat depth 2  off       0    2174 bytes  first16 0000000000009c9600009f3a00000876
+  GAP part13.dat depth 1  off  232444    2166 bytes  first16 04560234034604570cd90bc80ff80002
+  GAP part13.dat depth 1  off  272529       1 bytes  first16 00
+  GAP part13.dat depth 1  off  276841    2605 bytes  first16 0000460057003500240fc00f90006900
+  GAP part13.dat depth 1  off  310947       1 bytes  first16 00
+part14.dat         0        0    277394    278642   1.00x
+                   1        2     13043     15694   1.20x
+                   2     5842      9852     21936   2.23x
+                   1    14880     16672     64064   3.84x
+                   1    31552       508       708   1.39x
+                   1    32060      5244      9412   1.79x
+                   1    37304      7508     13754   1.83x
+                   1    44812      8894     35360   3.98x
+                   1    53706      6095      8320   1.37x
+                   1    59802     41076     72000   1.75x
+                   1   100878      6343      8340   1.31x
+                   2     3540      4411      9080   2.06x
+                   1   109666     31034     64064   2.06x
+                   1   140700      5239      9150   1.75x
+                   1   148468     34366     64064   1.86x
+                   1   182834      3255      4808   1.48x
+                   1   186090      5355     12656   2.36x
+                   1   191446      6030      6414   1.06x
+                   2      904      5510      9746   1.77x
+                   1   199806     22508     48064   2.14x
+                   1   222314      2688      3768   1.40x
+                   1   225002      4216      5436   1.29x
+                   2     2354      3082      5672   1.84x
+                   1   231088     28175     64064   2.27x
+                   1   259264     19378     51658   2.67x
+  part14.dat   25 streams total, depth 0 covers 277394/277394 bytes (100.0%)
+  GAP part14.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part14.dat depth 2  off       0    5842 bytes  first16 000000000000484a00004a460000072a
+  GAP part14.dat depth 1  off   13045    1835 bytes  first16 00043303220644021007520631032303
+  GAP part14.dat depth 1  off   59801       1 bytes  first16 00
+  GAP part14.dat depth 2  off       0    3540 bytes  first16 00000000000082c6000134140000098c
+  GAP part14.dat depth 2  off    7951     389 bytes  first16 00000000000000000000000000000000
+  GAP part14.dat depth 1  off  107221    2445 bytes  first16 0000070446000602250001005a022201
+  GAP part14.dat depth 1  off  145939    2529 bytes  first16 00000600070fee00010dcc0017010102
+  GAP part14.dat depth 1  off  186089       1 bytes  first16 00
+  GAP part14.dat depth 1  off  191445       1 bytes  first16 00
+  GAP part14.dat depth 2  off       0     904 bytes  first16 0000000000006106000000000000091a
+  GAP part14.dat depth 1  off  197476    2330 bytes  first16 02000300040005000600070008000900
+  GAP part14.dat depth 2  off       0    2354 bytes  first16 00000000000000000000755e0000074e
+  GAP part14.dat depth 1  off  229218    1870 bytes  first16 0a75087500010864096409740b960963
+  GAP part14.dat depth 1  off  259263       1 bytes  first16 00
+part15.dat         0        0    142080    142416   1.00x
+                   1        2      5468      6574   1.20x
+                   2     2458      4115      7390   1.80x
+                   1     7052     40134     64064   1.60x
+                   1    47186     10045     15240   1.52x
+                   1    57232     12772     36726   2.88x
+                   1    70004      7509      8858   1.18x
+                   2     3108      5749     10318   1.79x
+                   1    79670     40754     64064   1.57x
+                   1   120424      5794     12786   2.21x
+                   1   126218     16197     29916   1.85x
+  part15.dat   11 streams total, depth 0 covers 142080/142080 bytes (100.0%)
+  GAP part15.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part15.dat depth 2  off       0    2458 bytes  first16 000000000000a2f40000ca320000062e
+  GAP part15.dat depth 2  off    6573       1 bytes  first16 00
+  GAP part15.dat depth 1  off    5470    1582 bytes  first16 05450324065604340556033404350445
+  GAP part15.dat depth 1  off   57231       1 bytes  first16 00
+  GAP part15.dat depth 2  off       0    3108 bytes  first16 000000000000a79e0000be400000086c
+  GAP part15.dat depth 2  off    8857       1 bytes  first16 00
+  GAP part15.dat depth 1  off   77513    2157 bytes  first16 00043403340445022305450655023400
+  GAP part15.dat depth 1  off  142415       1 bytes  first16 00
+part16.dat         0        0     23598     24328   1.03x
+                   1        2      1913      2126   1.11x
+                   2      732      1393      2234   1.60x
+                   1     4956     15823     64064   4.05x
+                   1    20780      3548      6194   1.75x
+  part16.dat    5 streams total, depth 0 covers 23598/23598 bytes (100.0%)
+  GAP part16.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part16.dat depth 2  off       0     732 bytes  first16 0000000000000000000049b000000be0
+  GAP part16.dat depth 2  off    2125       1 bytes  first16 00
+  GAP part16.dat depth 1  off    1915    3041 bytes  first16 0000100aa90aa8022200110866054409
+  GAP part16.dat depth 1  off   20779       1 bytes  first16 00
+part17.dat         0        0     80824     81290   1.01x
+                   1        2       246       394   1.60x
+                   1     3428     28164     48064   1.71x
+                   1    31592     46879     90780   1.94x
+                   1    78472      2818      5776   2.05x
+  part17.dat    5 streams total, depth 0 covers 80824/80824 bytes (100.0%)
+  GAP part17.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part17.dat depth 1  off     248    3180 bytes  first16 0dcc0aaa0ccb0dcb0baa000108880cbb
+  GAP part17.dat depth 1  off   78471       1 bytes  first16 00
+part18.dat         0        0     58806     59236   1.01x
+                   1        2      7157      7488   1.05x
+                   2      806      6682     12320   1.84x
+                   1     9836     34182     48064   1.41x
+                   1    44018      7740     11648   1.50x
+                   1    51758      7478     24624   3.29x
+  part18.dat    6 streams total, depth 0 covers 58806/58806 bytes (100.0%)
+  GAP part18.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part18.dat depth 2  off       0     806 bytes  first16 0000000000008ffa0000ae3600000a74
+  GAP part18.dat depth 1  off    7159    2677 bytes  first16 00010004000300063305000522074406
+part19.dat         0        0     20160     20930   1.04x
+                   1        2       366       482   1.32x
+                   2      336       146       200   1.37x
+                   1     3592     17337     48064   2.77x
+  part19.dat    4 streams total, depth 0 covers 20160/20160 bytes (100.0%)
+  GAP part19.dat depth 1  off       0       2 bytes  first16 0000
+  GAP part19.dat depth 2  off       0     336 bytes  first16 00000000000000000000000000000c98
+  GAP part19.dat depth 1  off     368    3224 bytes  first16 08de010008dd07bd0aff06ac0bff0568
+  GAP part19.dat depth 1  off   20929       1 bytes  first16 00
+part2.dat          0        0    233642    234682   1.00x
+                   1        2     16251     18084   1.11x
+                   2     4048     14036     27306   1.95x
+                   1    18410     20753     64064   3.09x
+                   1    39164      2769      3592   1.30x
+                   1    41934     16083     62050   3.86x
+                   1    58018      6590      7712   1.17x
+                   2     2508      5203     10942   2.10x
+                   1    66456     13852     64064   4.62x
+                   1    80308       952      1484   1.56x
+                   1    81260      6029     13726   2.28x
+                   1    87290     35698     87024   2.44x
+                   1   122988      3790      5194   1.37x
+                   2     2886      2307      3580   1.55x
+                   1   128600     36098     64064   1.77x
+                   1   164698       491       706   1.44x
+                   1   165190     20674     51558   2.49x
+                   1   185864      3025      3504   1.16x
+                   2      968      2535      4136   1.63x
+                   1   190784     36884     48064   1.30x
+                   1   227668      5607     14484   2.58x
+                   1   233276      1405      2656   1.89x
+  part2.dat    22 streams total, depth 0 covers 233642/233642 bytes (100.0%)
+  GAP part2.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part2.dat/ depth 2  off       0    4048 bytes  first16 000000000000597e000064500000086c
+  GAP part2.dat/ depth 1  off   16253    2157 bytes  first16 000b600b500c700a500f000d820d8503
+  GAP part2.dat/ depth 1  off   39163       1 bytes  first16 00
+  GAP part2.dat/ depth 1  off   41933       1 bytes  first16 00
+  GAP part2.dat/ depth 1  off   58017       1 bytes  first16 00
+  GAP part2.dat/ depth 2  off       0    2508 bytes  first16 0000000000003d540000410c00000738
+  GAP part2.dat/ depth 2  off    7711       1 bytes  first16 00
+  GAP part2.dat/ depth 1  off   64608    1848 bytes  first16 0c700b600c710c600a500d850a600d84
+  GAP part2.dat/ depth 1  off   87289       1 bytes  first16 00
+  GAP part2.dat/ depth 2  off       0    2886 bytes  first16 00000000000094200000960c0000071e
+  GAP part2.dat/ depth 2  off    5193       1 bytes  first16 00
+  GAP part2.dat/ depth 1  off  126778    1822 bytes  first16 0089007700990066007800670145009a
+  GAP part2.dat/ depth 1  off  165189       1 bytes  first16 00
+  GAP part2.dat/ depth 2  off       0     968 bytes  first16 000000000000977a0000ad6200000766
+  GAP part2.dat/ depth 2  off    3503       1 bytes  first16 00
+  GAP part2.dat/ depth 1  off  188889    1895 bytes  first16 000cab03440355066704660366048807
+  GAP part2.dat/ depth 1  off  233275       1 bytes  first16 00
+  GAP part2.dat/ depth 1  off  234681       1 bytes  first16 00
+part3.dat          0        0    217532    218980   1.01x
+                   1        2     12904     15680   1.22x
+                   2     6010      9669     22130   2.29x
+                   1    14740     16672     64064   3.84x
+                   1    31412       508       708   1.39x
+                   1    31920     10098     17546   1.74x
+                   1    42018      8894     35360   3.98x
+                   1    50912      6095      8320   1.37x
+                   1    57008     41076     72000   1.75x
+                   1    98084      6203      7056   1.14x
+                   2     2026      5029      8870   1.76x
+                   1   107314     32838     48064   1.46x
+                   1   140152      6619      9422   1.42x
+                   1   146772      3337      9528   2.86x
+                   1   150110       866      1314   1.52x
+                   1   152400     10234     64064   6.26x
+                   1   162634      4667      6690   1.43x
+                   1   167302      3624      9990   2.76x
+                   1   170926      1795      1874   1.04x
+                   2      282      1591      2510   1.58x
+                   1   175524     42382     48064   1.13x
+                   1   217906      1074      2176   2.03x
+  part3.dat    22 streams total, depth 0 covers 217532/217532 bytes (100.0%)
+  GAP part3.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part3.dat/ depth 2  off       0    6010 bytes  first16 000000000000484a00004a460000072a
+  GAP part3.dat/ depth 2  off   15679       1 bytes  first16 00
+  GAP part3.dat/ depth 1  off   12906    1834 bytes  first16 04330322064402100752063103230300
+  GAP part3.dat/ depth 1  off   57007       1 bytes  first16 00
+  GAP part3.dat/ depth 2  off       0    2026 bytes  first16 0000000000008c180000a5f400000bd2
+  GAP part3.dat/ depth 2  off    7055       1 bytes  first16 00
+  GAP part3.dat/ depth 1  off  104287    3027 bytes  first16 00012308980001000207770013023205
+  GAP part3.dat/ depth 1  off  146771       1 bytes  first16 00
+  GAP part3.dat/ depth 1  off  150109       1 bytes  first16 00
+  GAP part3.dat/ depth 1  off  150976    1424 bytes  first16 09000700093400020758085809690536
+  GAP part3.dat/ depth 1  off  167301       1 bytes  first16 00
+  GAP part3.dat/ depth 2  off       0     282 bytes  first16 00000000000000000000b08000000af2
+  GAP part3.dat/ depth 2  off    1873       1 bytes  first16 00
+  GAP part3.dat/ depth 1  off  172721    2803 bytes  first16 00010101100223011202110122022202
+part4.dat          0        0    274910    276070   1.00x
+                   1        2     34209     39432   1.15x
+                   2    10612     28819     65274   2.26x
+                   1    36490     16967     64064   3.78x
+                   1    53458      1294      2108   1.63x
+                   1    54752      9127     12000   1.31x
+                   1    63880     14898     37794   2.54x
+                   1    78778     11852     31450   2.65x
+                   1    90630      3096      6706   2.17x
+                   1    93726      3508      9216   2.63x
+                   1    97234      8055     22160   2.75x
+                   1   108216     35553     64064   1.80x
+                   1   143770      8648     10928   1.26x
+                   2     4280      6647     12120   1.82x
+                   1   155552     37801     64064   1.69x
+                   1   193354      3782      4908   1.30x
+                   1   197136      3791      4908   1.29x
+                   1   200928     13545     37308   2.75x
+                   1   214474     14531     16712   1.15x
+                   2     4770     11941     23496   1.97x
+                   1   230922     37411     64064   1.71x
+                   1   268334      1314      1582   1.20x
+                   1   269648      6421     21002   3.27x
+  part4.dat    23 streams total, depth 0 covers 274910/274910 bytes (100.0%)
+  GAP part4.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part4.dat/ depth 2  off       0   10612 bytes  first16 0000000000004b2e000073e4000008e6
+  GAP part4.dat/ depth 2  off   39431       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off   34211    2279 bytes  first16 00002500240157004600140036025802
+  GAP part4.dat/ depth 1  off   53457       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off   63879       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off  105289    2927 bytes  first16 00000600170005096004000840050009
+  GAP part4.dat/ depth 1  off  143769       1 bytes  first16 00
+  GAP part4.dat/ depth 2  off       0    4280 bytes  first16 0000000000009fe80000bd7e00000c3e
+  GAP part4.dat/ depth 2  off   10927       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off  152418    3134 bytes  first16 0ec70eb70db600020da60ec800030005
+  GAP part4.dat/ depth 1  off  193353       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off  200927       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off  214473       1 bytes  first16 00
+  GAP part4.dat/ depth 2  off       0    4770 bytes  first16 00000000000099a000009ec20000077c
+  GAP part4.dat/ depth 2  off   16711       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off  229005    1917 bytes  first16 00026803570234012402470246015601
+  GAP part4.dat/ depth 1  off  268333       1 bytes  first16 00
+  GAP part4.dat/ depth 1  off  276069       1 bytes  first16 00
+part5.dat          0        0    177862    178494   1.00x
+                   1        2     13293     15458   1.16x
+                   2     4416     11041     22400   2.03x
+                   1    15646     37619     64064   1.70x
+                   1    53266      6961      9416   1.35x
+                   1    62652     36982     64064   1.73x
+                   1    99634      5586      7492   1.34x
+                   1   105220     10089     35142   3.48x
+                   1   115310      5478      8336   1.52x
+                   1   120788      5300     18950   3.58x
+                   1   126088     13648     17274   1.27x
+                   2     7752      9521     18060   1.90x
+                   1   141458     16460     64064   3.89x
+                   1   157918      5321      7350   1.38x
+                   1   163240      9156     24764   2.70x
+                   1   172396       132       960   7.27x
+                   1   172528       165       960   5.82x
+                   1   172694       176       960   5.45x
+                   1   172870       147       960   6.53x
+                   1   173018       142       960   6.76x
+                   1   173160      2582     32000  12.39x
+                   1   175742       975      8000   8.21x
+                   1   176718      1775     32000  18.03x
+  part5.dat    23 streams total, depth 0 covers 177862/177862 bytes (100.0%)
+  GAP part5.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part5.dat/ depth 2  off       0    4416 bytes  first16 0000000000009c2200018e7e0000092e
+  GAP part5.dat/ depth 2  off   15457       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off   13295    2351 bytes  first16 000012002300330045069a00100fc401
+  GAP part5.dat/ depth 1  off   53265       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off   60227    2425 bytes  first16 000feb0dc80045003300230012015607
+  GAP part5.dat/ depth 1  off  115309       1 bytes  first16 00
+  GAP part5.dat/ depth 2  off       0    7752 bytes  first16 000000000000470600005bd0000006ba
+  GAP part5.dat/ depth 2  off   17273       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off  139736    1722 bytes  first16 0ed80c920a830345035603550a710c80
+  GAP part5.dat/ depth 1  off  163239       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off  172693       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off  173017       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off  176717       1 bytes  first16 00
+  GAP part5.dat/ depth 1  off  178493       1 bytes  first16 00
+part6.dat          0        0     56186     56724   1.01x
+                   1        2      5999      7312   1.22x
+                   2     2790      4508      8272   1.83x
+                   1     7408     15449     64064   4.15x
+                   1    22858       506      1042   2.06x
+                   1    24994     23695     64064   2.70x
+                   1    48690       639       868   1.36x
+                   1    49330      7394     33426   4.52x
+  part6.dat     8 streams total, depth 0 covers 56186/56186 bytes (100.0%)
+  GAP part6.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part6.dat/ depth 2  off       0    2790 bytes  first16 00000000000041d80000a9400000057e
+  GAP part6.dat/ depth 2  off    7298      14 bytes  first16 00454e4400454e4400454e440045
+  GAP part6.dat/ depth 1  off    6001    1407 bytes  first16 00000000000000000000000000000000
+  GAP part6.dat/ depth 1  off   22857       1 bytes  first16 00
+  GAP part6.dat/ depth 1  off   23364    1630 bytes  first16 0344023204550cb8056608ab00120cb7
+  GAP part6.dat/ depth 1  off   48689       1 bytes  first16 00
+  GAP part6.dat/ depth 1  off   49329       1 bytes  first16 00
+part7.dat          0        0    139761    247256   1.77x
+                   1        2      3077      4466   1.45x
+                   2     3568       898      1346   1.50x
+                   1     3568      9248     17280   1.87x
+                   1   227856     19399     57088   2.94x
+  part7.dat     5 streams total, depth 0 covers 139761/139761 bytes (100.0%)
+  GAP part7.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part7.dat/ depth 2  off       0    3568 bytes  first16 000000000000000000036e0800000000
+  GAP part7.dat/ depth 1  off    3079     489 bytes  first16 00000009980d95043204420443065205
+  GAP part7.dat/ depth 1  off   12816  215040 bytes  first16 c00ffffd3fc003ffe0c09900bc03f8dc
+  GAP part7.dat/ depth 1  off  247255       1 bytes  first16 00
+part8.dat          0        0    160743    164962   1.03x
+                   1        2      2655      3146   1.18x
+                   2     1288      1858      3124   1.68x
+                   1     4424     36521     64064   1.75x
+                   1    40946      1615      3310   2.05x
+                   1    42562     13699     21286   1.55x
+                   1    56262      6483      8118   1.25x
+                   2     3390      4727      8526   1.80x
+                   1    65196     37239     64064   1.72x
+                   1   102436      2453      3058   1.25x
+                   1   104890      5221     13038   2.50x
+                   1   110112      4809      5880   1.22x
+                   2     2028      3852      8798   2.28x
+                   1   117124     35415     64064   1.81x
+                   1   152540      6560      8778   1.34x
+  part8.dat    15 streams total, depth 0 covers 160743/160743 bytes (100.0%)
+  GAP part8.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part8.dat/ depth 2  off       0    1288 bytes  first16 000000000000959000009be0000006e6
+  GAP part8.dat/ depth 1  off    2657    1767 bytes  first16 000b610ea30d71012302330122013302
+  GAP part8.dat/ depth 1  off   40945       1 bytes  first16 00
+  GAP part8.dat/ depth 1  off   42561       1 bytes  first16 00
+  GAP part8.dat/ depth 1  off   56261       1 bytes  first16 00
+  GAP part8.dat/ depth 2  off       0    3390 bytes  first16 0000000000009b0a0000a4a000000992
+  GAP part8.dat/ depth 2  off    8117       1 bytes  first16 00
+  GAP part8.dat/ depth 1  off   62745    2451 bytes  first16 0009d009000356034503570467086706
+  GAP part8.dat/ depth 1  off  102435       1 bytes  first16 00
+  GAP part8.dat/ depth 1  off  104889       1 bytes  first16 00
+  GAP part8.dat/ depth 1  off  110111       1 bytes  first16 00
+  GAP part8.dat/ depth 2  off       0    2028 bytes  first16 00000000000092f20000ac920000089a
+  GAP part8.dat/ depth 1  off  114921    2203 bytes  first16 000f600b800a7009700ed80b910ff808
+  GAP part8.dat/ depth 1  off  152539       1 bytes  first16 00
+  GAP part8.dat/ depth 1  off  159100    5862 bytes  first16 003403f7000802f00061001203f70008
+part9.dat          0        0    288510    289522   1.00x
+                   1        2     11632     12902   1.11x
+                   2     2628     10274     20048   1.95x
+                   1    14054     37947     64064   1.69x
+                   1    52002     11829     15198   1.28x
+                   1    63832     13386     36580   2.73x
+                   1    77218     10749     12238   1.14x
+                   2     2996      9242     17232   1.86x
+                   1    90074     37412     64064   1.71x
+                   1   127486      4811      6270   1.30x
+                   1   132298      5649     17740   3.14x
+                   1   137948     10008     11206   1.12x
+                   2     2590      8615     15970   1.85x
+                   1   149800     38259     64064   1.67x
+                   1   188060      3663      4606   1.26x
+                   1   191724      7886     22218   2.82x
+                   1   199610      4945      6010   1.22x
+                   2     2254      3756      6446   1.72x
+                   1   206616     36376     64064   1.76x
+                   1   242992      2483      3432   1.38x
+                   1   245476     10359     34256   3.31x
+                   1   257142      7438     48064   6.46x
+                   1   264580     24942     36340   1.46x
+  part9.dat    23 streams total, depth 0 covers 288510/288510 bytes (100.0%)
+  GAP part9.dat/ depth 1  off       0       2 bytes  first16 0000
+  GAP part9.dat/ depth 2  off       0    2628 bytes  first16 0000000000009db00000cbe600000974
+  GAP part9.dat/ depth 1  off   11634    2420 bytes  first16 0a580379086a00580408004708590057
+  GAP part9.dat/ depth 1  off   52001       1 bytes  first16 00
+  GAP part9.dat/ depth 1  off   63831       1 bytes  first16 00
+  GAP part9.dat/ depth 2  off       0    2996 bytes  first16 0000000000009a5e0000ad2a0000083a
+  GAP part9.dat/ depth 1  off   87967    2107 bytes  first16 00080600670079062802070406004506
+  GAP part9.dat/ depth 1  off  132297       1 bytes  first16 00
+  GAP part9.dat/ depth 1  off  137947       1 bytes  first16 00
+  GAP part9.dat/ depth 2  off       0    2590 bytes  first16 0000000000009ca80000aaf800000734
+  GAP part9.dat/ depth 2  off   11205       1 bytes  first16 00
+  GAP part9.dat/ depth 1  off  147956    1844 bytes  first16 00040026009900050045003600470055
+  GAP part9.dat/ depth 1  off  188059       1 bytes  first16 00
+  GAP part9.dat/ depth 1  off  191723       1 bytes  first16 00
+  GAP part9.dat/ depth 2  off       0    2254 bytes  first16 000000000000962400009fd80000080c
+  GAP part9.dat/ depth 1  off  204555    2061 bytes  first16 00005600450337006700470326065804
+  GAP part9.dat/ depth 1  off  245475       1 bytes  first16 00
+  GAP part9.dat/ depth 1  off  255835    1307 bytes  first16 00000000000000000000000000000000
+scene10.dat        0        0      9481     12138   1.28x
+                   1     5146      6992     12486   1.79x
+scene10.dat        0    11252     31085     64064   2.06x
+scene10.dat        0    42338     27855     64102   2.30x
+  scene10.dat   4 streams total, depth 0 covers 68421/70194 bytes (97.5%)
+  GAP scene10.da depth 1  off       0    5146 bytes  first16 000000000000000000008058000006ea
+  GAP scene10.da depth 0  off    9481    1771 bytes  first16 00096603250336043604250535022504
+  GAP scene10.da depth 0  off   42337       1 bytes  first16 00
+  GAP scene10.da depth 0  off   70193       1 bytes  first16 00
+scene11.dat        0        0     10218     13154   1.29x
+                   1     5888      7265     12842   1.77x
+scene11.dat        0    11620     28125     64064   2.28x
+scene11.dat        0    39746      7412      8922   1.20x
+scene11.dat        0    47158     25853     54494   2.11x
+  scene11.dat   5 streams total, depth 0 covers 71608/73012 bytes (98.1%)
+  GAP scene11.da depth 1  off       0    5888 bytes  first16 00000000000073580000904c0000057a
+  GAP scene11.da depth 1  off   13153       1 bytes  first16 00
+  GAP scene11.da depth 0  off   10218    1402 bytes  first16 0211031107450855096603250a230234
+  GAP scene11.da depth 0  off   39745       1 bytes  first16 00
+  GAP scene11.da depth 0  off   73011       1 bytes  first16 00
+scene37.dat        0        0       516       732   1.42x
+scene37.dat        0     3176     18400     64064   3.48x
+scene37.dat        0    21576     13906     22756   1.64x
+  scene37.dat   3 streams total, depth 0 covers 32822/35482 bytes (92.5%)
+  GAP scene37.da depth 0  off     516    2660 bytes  first16 00010012001100100123024504660235
+scene38.dat        0        0       596       964   1.62x
+scene38.dat        0     3756     29598     48064   1.62x
+scene38.dat        0    33354      2779      4846   1.74x
+  scene38.dat   3 streams total, depth 0 covers 32973/36134 bytes (91.3%)
+  GAP scene38.da depth 0  off     596    3160 bytes  first16 00010012001100130114012304660024
+  GAP scene38.da depth 0  off   36133       1 bytes  first16 00
+scene39.dat        0        0      1047      1180   1.13x
+                   1      354       826      1258   1.52x
+scene39.dat        0     3044     42728     48064   1.12x
+  scene39.dat   3 streams total, depth 0 covers 43775/45772 bytes (95.6%)
+  GAP scene39.da depth 1  off       0     354 bytes  first16 000000000000000000000000000007cc
+  GAP scene39.da depth 0  off    1047    1997 bytes  first16 00011202220a34082302340b22062301
+scene51.dat        0        0     16377     17638   1.08x
+                   1     3060     14577     30254   2.08x
+scene51.dat        0    18946     34551     64064   1.85x
+scene51.dat        0    53498      3177      4838   1.52x
+scene51.dat        0    56676      7738     27260   3.52x
+  scene51.dat   5 streams total, depth 0 covers 61843/64414 bytes (96.0%)
+  GAP scene51.da depth 1  off       0    3060 bytes  first16 000000000000910000009d6a00000a08
+  GAP scene51.da depth 1  off   17637       1 bytes  first16 00
+  GAP scene51.da depth 0  off   16377    2569 bytes  first16 00056702340345044605560456067907
+  GAP scene51.da depth 0  off   53497       1 bytes  first16 00
+  GAP scene51.da depth 0  off   56675       1 bytes  first16 00
+scene56.dat        0        0       197       304   1.54x
+scene56.dat        0     2098     30882     48064   1.56x
+scene56.dat        0    32980     11893     20514   1.72x
+  scene56.dat   3 streams total, depth 0 covers 42972/44874 bytes (95.8%)
+  GAP scene56.da depth 0  off     197    1901 bytes  first16 0005bb00010aa909aa05ba04bb06cb05
+  GAP scene56.da depth 0  off   44873       1 bytes  first16 00
+title.np           0        0     44855     68810   1.53x
+  title.np      1 streams total, depth 0 covers 44855/44855 bytes (100.0%)
+
+=== TOTALS BY DEPTH ===
+depth 0    62 streams     4324396 packed     5664640 unpacked   1.31x
+depth 1   236 streams     2899539 packed     6078872 unpacked   2.10x
+depth 2    44 streams      309870 packed      609936 unpacked   1.97x
+leaf streams (nothing packed inside them): 272, 8067126 bytes
+gaps: 259, 1092381 bytes

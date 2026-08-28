@@ -1,0 +1,617 @@
+{
+ "dirs": [
+  {
+   "path": "/",
+   "lba": 22,
+   "size": 4096
+  },
+  {
+   "path": "/C",
+   "lba": 26,
+   "size": 2048
+  },
+  {
+   "path": "/s",
+   "lba": 24,
+   "size": 2048
+  }
+ ],
+ "dirrecs": [
+  {
+   "path": "/C",
+   "name": "C",
+   "lba": 26,
+   "size": 2048,
+   "date": "1994-08-26 14:02:54 +0",
+   "flags": 2,
+   "reclen": 34,
+   "raw_name": "C",
+   "dirdate": "1994-08-26 14:02:54 +0"
+  },
+  {
+   "path": "/s",
+   "name": "s",
+   "lba": 24,
+   "size": 2048,
+   "date": "1994-08-26 14:04:05 +0",
+   "flags": 2,
+   "reclen": 34,
+   "raw_name": "s",
+   "dirdate": "1994-08-26 14:04:05 +0"
+  }
+ ],
+ "files": [
+  {
+   "path": "/1meg.pak",
+   "name": "1meg.pak",
+   "lba": 77,
+   "size": 5532,
+   "date": "1994-08-26 11:30:09 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "1meg.pak;1",
+   "sha1": "6d3f3ecddbd089ea7c44dbae040bb717f577fdfd"
+  },
+  {
+   "path": "/all.all",
+   "name": "all.all",
+   "lba": 80,
+   "size": 5757,
+   "date": "1994-08-26 11:30:48 +0",
+   "flags": 0,
+   "reclen": 42,
+   "raw_name": "all.all;1",
+   "sha1": "c0b2f64cd3a2137bcc79666ce2720a4b42e65644"
+  },
+  {
+   "path": "/book.dat",
+   "name": "book.dat",
+   "lba": 83,
+   "size": 138332,
+   "date": "1994-08-26 11:30:23 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "book.dat;1",
+   "sha1": "9c406538d50eac2001aad898df7a884130d27b81"
+  },
+  {
+   "path": "/book.pak",
+   "name": "book.pak",
+   "lba": 151,
+   "size": 3014,
+   "date": "1994-08-26 11:30:29 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "book.pak;1",
+   "sha1": "7f2ea67cb4252c31955f647ec4b1db52a0d21630"
+  },
+  {
+   "path": "/boris.spr",
+   "name": "boris.spr",
+   "lba": 153,
+   "size": 17392,
+   "date": "1994-08-26 11:31:09 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "boris.spr;1",
+   "sha1": "ffc50fcc5d2671376aba6cedf2f30b7fb9d10b2f"
+  },
+  {
+   "path": "/boris2.spr",
+   "name": "boris2.spr",
+   "lba": 162,
+   "size": 23356,
+   "date": "1994-08-26 11:31:13 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "boris2.spr;1",
+   "sha1": "2abd55495a81a02ff2b982c25de01442cace9e4d"
+  },
+  {
+   "path": "/code.prg",
+   "name": "code.prg",
+   "lba": 57,
+   "size": 37841,
+   "date": "1994-09-13 09:30:14 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "code.prg;1",
+   "sha1": "5b7a8d27ddb310ed0e57ce5fc626399c98ec37e4"
+  },
+  {
+   "path": "/copper.prg",
+   "name": "copper.prg",
+   "lba": 76,
+   "size": 583,
+   "date": "1994-08-26 11:30:42 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "copper.prg;1",
+   "sha1": "4ff9d9fe9a8172a9e4e19497a42a99c3fc553672"
+  },
+  {
+   "path": "/fmem.pak",
+   "name": "fmem.pak",
+   "lba": 174,
+   "size": 17446,
+   "date": "1994-08-26 11:30:56 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "fmem.pak;1",
+   "sha1": "317afc3386f3c2520e16c2aae13ad1f6a6717011"
+  },
+  {
+   "path": "/hand.spr",
+   "name": "hand.spr",
+   "lba": 183,
+   "size": 374,
+   "date": "1994-08-26 11:31:05 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "hand.spr;1",
+   "sha1": "576d85a1fe7faa379f0ed7ec7206f448bfeb9a1d"
+  },
+  {
+   "path": "/icons.all",
+   "name": "icons.all",
+   "lba": 184,
+   "size": 12181,
+   "date": "1994-08-26 11:30:52 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "icons.all;1",
+   "sha1": "1a4a1f572943e3b77b111939f0dd2eed81ac8180"
+  },
+  {
+   "path": "/icons1.pak",
+   "name": "icons1.pak",
+   "lba": 190,
+   "size": 7604,
+   "date": "1994-08-26 11:31:34 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "icons1.pak;1",
+   "sha1": "7ce97314a3b48242c4ff6b3a26c4aafb1ca2ecac"
+  },
+  {
+   "path": "/intro.dat",
+   "name": "intro.dat",
+   "lba": 194,
+   "size": 269774,
+   "date": "1994-08-26 11:29:56 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "intro.dat;1",
+   "sha1": "fabd2e65b15c78d3cbb578be02b356a14e444843"
+  },
+  {
+   "path": "/intro.pak",
+   "name": "intro.pak",
+   "lba": 326,
+   "size": 22696,
+   "date": "1994-08-26 11:30:00 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "intro.pak;1",
+   "sha1": "b99848d05c204912039a9fa4b5f78796a363b9f6"
+  },
+  {
+   "path": "/intro.prg",
+   "name": "intro.prg",
+   "lba": 338,
+   "size": 29996,
+   "date": "1994-09-13 09:30:19 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "intro.prg;1",
+   "sha1": "837ee58a06da124b8d7027b92737da155f3d7103"
+  },
+  {
+   "path": "/king.dat",
+   "name": "king.dat",
+   "lba": 353,
+   "size": 135927,
+   "date": "1994-08-26 11:31:47 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "king.dat;1",
+   "sha1": "dbcc134cb1c3f62e9a7688ce05c21c6e979ccf48"
+  },
+  {
+   "path": "/king.pak",
+   "name": "king.pak",
+   "lba": 420,
+   "size": 23482,
+   "date": "1994-08-26 11:31:38 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "king.pak;1",
+   "sha1": "2a9f7450576043c47bfed85227ad99eb2ded9b19"
+  },
+  {
+   "path": "/lang.pak",
+   "name": "lang.pak",
+   "lba": 432,
+   "size": 502,
+   "date": "1994-08-26 11:30:04 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "lang.pak;1",
+   "sha1": "cce1e407a42d0b80118194f70716c3a35c3746fa"
+  },
+  {
+   "path": "/loader",
+   "name": "loader",
+   "lba": 37,
+   "size": 40820,
+   "date": "1994-08-26 18:59:56 +0",
+   "flags": 0,
+   "reclen": 42,
+   "raw_name": "loader;1",
+   "sha1": "e2ba46e734aeeb39af5b5dfbdc128cf226fc9ce5"
+  },
+  {
+   "path": "/logo.pak",
+   "name": "logo.pak",
+   "lba": 433,
+   "size": 2038,
+   "date": "1994-08-26 11:29:18 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "logo.pak;1",
+   "sha1": "3a9cfaf421072d5e248727e9210c4552ae8e9897"
+  },
+  {
+   "path": "/menu.dat",
+   "name": "menu.dat",
+   "lba": 434,
+   "size": 4093,
+   "date": "1994-08-26 11:31:32 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "menu.dat;1",
+   "sha1": "b98016eb2cfe45bb30aa85951d8861afd26d73e8"
+  },
+  {
+   "path": "/part1.dat",
+   "name": "part1.dat",
+   "lba": 436,
+   "size": 261659,
+   "date": "1994-09-02 13:56:46 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part1.dat;1",
+   "sha1": "a3bc5164f3391915072949035a15bfa351bbf829"
+  },
+  {
+   "path": "/part10.dat",
+   "name": "part10.dat",
+   "lba": 564,
+   "size": 66877,
+   "date": "1994-08-26 11:38:19 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part10.dat;1",
+   "sha1": "9bf0a28313f4f7a18ceb9cfe2e0cca4ca6746707"
+  },
+  {
+   "path": "/part11.dat",
+   "name": "part11.dat",
+   "lba": 597,
+   "size": 155375,
+   "date": "1994-08-31 09:39:38 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part11.dat;1",
+   "sha1": "104745427eb00b1c31cc54cfd10ad9ee25166809"
+  },
+  {
+   "path": "/part12.dat",
+   "name": "part12.dat",
+   "lba": 673,
+   "size": 249670,
+   "date": "1994-09-02 13:57:12 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part12.dat;1",
+   "sha1": "a4add626d0ff81bb383390150076f00d7ad06e59"
+  },
+  {
+   "path": "/part13.dat",
+   "name": "part13.dat",
+   "lba": 795,
+   "size": 281618,
+   "date": "1994-08-26 11:36:26 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part13.dat;1",
+   "sha1": "9e67623b8d4eb4cbbbc5de764b8bf032afd5b81b"
+  },
+  {
+   "path": "/part14.dat",
+   "name": "part14.dat",
+   "lba": 933,
+   "size": 277394,
+   "date": "1994-08-26 11:36:42 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part14.dat;1",
+   "sha1": "41e6dfda9c5455098a5f479dc607db90a9dbfa54"
+  },
+  {
+   "path": "/part15.dat",
+   "name": "part15.dat",
+   "lba": 1069,
+   "size": 142080,
+   "date": "1994-08-26 11:36:52 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part15.dat;1",
+   "sha1": "42a57f05f02a69be122b776b26041f737483da76"
+  },
+  {
+   "path": "/part16.dat",
+   "name": "part16.dat",
+   "lba": 1139,
+   "size": 23598,
+   "date": "1994-08-26 11:36:55 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part16.dat;1",
+   "sha1": "ff550dc3bb424f54c86decdd692dc8fa2490230e"
+  },
+  {
+   "path": "/part17.dat",
+   "name": "part17.dat",
+   "lba": 1151,
+   "size": 80824,
+   "date": "1994-08-26 11:37:02 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part17.dat;1",
+   "sha1": "6697fd41f963518f481be2afa115c0cb27124e99"
+  },
+  {
+   "path": "/part18.dat",
+   "name": "part18.dat",
+   "lba": 1191,
+   "size": 58806,
+   "date": "1994-08-26 11:31:30 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part18.dat;1",
+   "sha1": "72aab81cad8ac36cebc8e4887472570c6fc7301f"
+  },
+  {
+   "path": "/part19.dat",
+   "name": "part19.dat",
+   "lba": 1220,
+   "size": 20160,
+   "date": "1994-08-26 11:31:24 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "part19.dat;1",
+   "sha1": "49b3d7dd5c6a6f8383ddc7072228504c80ee24cd"
+  },
+  {
+   "path": "/part2.dat",
+   "name": "part2.dat",
+   "lba": 1230,
+   "size": 233642,
+   "date": "1994-09-02 13:56:56 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part2.dat;1",
+   "sha1": "27c5cb28503ab4cbfd7fdec1492a345edd8d1679"
+  },
+  {
+   "path": "/part3.dat",
+   "name": "part3.dat",
+   "lba": 1345,
+   "size": 217532,
+   "date": "1994-08-26 11:32:52 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part3.dat;1",
+   "sha1": "e1c3ce311066cb614b0f6ffcc6ad34fb976d2a35"
+  },
+  {
+   "path": "/part4.dat",
+   "name": "part4.dat",
+   "lba": 1452,
+   "size": 274910,
+   "date": "1994-08-26 11:34:27 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part4.dat;1",
+   "sha1": "2f89a04f2b043a3311bb5274c1a3cc6c1cd682e9"
+  },
+  {
+   "path": "/part5.dat",
+   "name": "part5.dat",
+   "lba": 1587,
+   "size": 177862,
+   "date": "1994-08-26 11:34:38 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part5.dat;1",
+   "sha1": "ed717670b68f7bdb2e2c287b285d4b38643dda92"
+  },
+  {
+   "path": "/part6.dat",
+   "name": "part6.dat",
+   "lba": 1674,
+   "size": 56186,
+   "date": "1994-09-02 13:57:00 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part6.dat;1",
+   "sha1": "6802ed40e4575d4bb93eaf438b93320e84877b28"
+  },
+  {
+   "path": "/part7.dat",
+   "name": "part7.dat",
+   "lba": 1702,
+   "size": 139761,
+   "date": "1994-08-26 11:34:52 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part7.dat;1",
+   "sha1": "0d8de222657acb22e26ad295f59d945ccb007ab5"
+  },
+  {
+   "path": "/part8.dat",
+   "name": "part8.dat",
+   "lba": 1771,
+   "size": 160743,
+   "date": "1994-08-26 11:35:02 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part8.dat;1",
+   "sha1": "df18793225d79b419c189226bba3354e590bb304"
+  },
+  {
+   "path": "/part9.dat",
+   "name": "part9.dat",
+   "lba": 1850,
+   "size": 288510,
+   "date": "1994-08-26 11:38:14 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "part9.dat;1",
+   "sha1": "21d617bb19bf7cc2bbfaaccc1f21a23147f0818e"
+  },
+  {
+   "path": "/scene10.dat",
+   "name": "scene10.dat",
+   "lba": 1991,
+   "size": 70194,
+   "date": "1994-08-26 11:32:58 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene10.dat;1",
+   "sha1": "ea9a8e3e09eb066f43b08ec67359e764bef0d38d"
+  },
+  {
+   "path": "/scene11.dat",
+   "name": "scene11.dat",
+   "lba": 2026,
+   "size": 73012,
+   "date": "1994-08-26 11:33:03 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene11.dat;1",
+   "sha1": "dab37813b9d3779d080b14fa79468aa114aa24de"
+  },
+  {
+   "path": "/scene37.dat",
+   "name": "scene37.dat",
+   "lba": 2062,
+   "size": 35482,
+   "date": "1994-08-26 11:35:06 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene37.dat;1",
+   "sha1": "266213bb67c3a75c5a4cf708b89b23788d457e65"
+  },
+  {
+   "path": "/scene38.dat",
+   "name": "scene38.dat",
+   "lba": 2080,
+   "size": 36134,
+   "date": "1994-08-26 11:37:05 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene38.dat;1",
+   "sha1": "2f1f5eea10678a8d7ee9751f6e2cf1ac08acf091"
+  },
+  {
+   "path": "/scene39.dat",
+   "name": "scene39.dat",
+   "lba": 2098,
+   "size": 45772,
+   "date": "1994-08-26 11:31:19 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene39.dat;1",
+   "sha1": "185e43d95278500e1a81fe9ede53f948d73b3bb9"
+  },
+  {
+   "path": "/scene51.dat",
+   "name": "scene51.dat",
+   "lba": 2121,
+   "size": 64414,
+   "date": "1994-08-26 11:38:50 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene51.dat;1",
+   "sha1": "6d7ba0181604bfcdce308ee5ae1ac3248f55ca43"
+  },
+  {
+   "path": "/scene56.dat",
+   "name": "scene56.dat",
+   "lba": 2153,
+   "size": 44874,
+   "date": "1994-08-26 11:38:54 +0",
+   "flags": 0,
+   "reclen": 46,
+   "raw_name": "scene56.dat;1",
+   "sha1": "18876bbbcef82725a2f5c9cd6329242a3b4739c0"
+  },
+  {
+   "path": "/title.np",
+   "name": "title.np",
+   "lba": 2175,
+   "size": 44855,
+   "date": "1994-08-26 11:29:36 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "title.np;1",
+   "sha1": "1310b04e544790747128adbae754b5c03dd9ef22"
+  },
+  {
+   "path": "/C/FreeAnim",
+   "name": "FreeAnim",
+   "lba": 35,
+   "size": 3492,
+   "date": "1993-05-19 12:06:29 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "FreeAnim;1",
+   "sha1": "449c610071ace58d8c7877aafd114588b8aa7074"
+  },
+  {
+   "path": "/C/noopenwb",
+   "name": "noopenwb",
+   "lba": 34,
+   "size": 204,
+   "date": "1993-11-03 11:22:26 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "noopenwb;1",
+   "sha1": "e0538ef1edf0e26677bb5f042158e643a337c41e"
+  },
+  {
+   "path": "/C/SetPatch",
+   "name": "SetPatch",
+   "lba": 27,
+   "size": 13200,
+   "date": "1993-11-11 09:50:58 +0",
+   "flags": 0,
+   "reclen": 44,
+   "raw_name": "SetPatch;1",
+   "sha1": "00d74a35300f7009ed02bc47db88427e9e0fc0a5"
+  },
+  {
+   "path": "/s/Startup-Sequence",
+   "name": "Startup-Sequence",
+   "lba": 25,
+   "size": 59,
+   "date": "1994-08-26 14:04:05 +0",
+   "flags": 0,
+   "reclen": 52,
+   "raw_name": "Startup-Sequence;1",
+   "sha1": "4d442ed8c961eb5e0ac24a48da707624f48c4350"
+  }
+ ]
+}

@@ -1,0 +1,24 @@
+### _work/unpacked/copper.prg/copper.prg.000000.bin  --  4 candidate copper lists (>= 8 instructions)
+  list at file 0x000010 (hunk +0x000010), 3281 instructions, 13124 bytes
+    bitplane pointers written: [1, 2, 3, 4, 5, 6]
+    BPLCON2 $001b   KILLEHB(bit9)=0
+    BPLCON0 $6200 at 0x000020  ->  BPU=6  COLOR
+    BPLCON0 $0200 at 0x003344  ->  BPU=0  COLOR
+  list at file 0x003354 (hunk +0x003354), 86 instructions, 344 bytes
+    bitplane pointers written: [1, 2, 3, 4, 5, 6]
+    BPLCON0 $0000 at 0x0033d4  ->  BPU=0  
+    BPLCON0 $5200 at 0x003498  ->  BPU=5  COLOR
+  list at file 0x0034ac (hunk +0x0034ac), 61 instructions, 244 bytes
+    bitplane pointers written: [1, 2, 3, 4, 5, 6]
+    BPLCON0 $0000 at 0x0034c8  ->  BPU=0  
+    BPLCON0 $5200 at 0x00358c  ->  BPU=5  COLOR
+  total BPLCON0 writes in qualifying lists: 6
+### _work/unpacked/intro.prg/intro.prg.000000.bin  --  15 candidate copper lists (>= 10 instructions)
+  list at file 0x001522 (hunk +0x001522), 232 instructions, 928 bytes
+    bitplane pointers written: none
+    BPLCON0 $0000 at 0x0018b6  ->  BPU=0  
+  list at file 0x0018c2 (hunk +0x0018c2), 72 instructions, 288 bytes
+    bitplane pointers written: [1, 2, 3, 4, 5, 6]
+    BPLCON2 $0009   KILLEHB(bit9)=0
+    BPLCON0 $6200 at 0x0018d2  ->  BPU=6  COLOR
+  total BPLCON0 writes in qualifying lists: 2

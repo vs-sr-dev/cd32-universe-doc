@@ -1,0 +1,12 @@
+=== Akiko base/pointer loads (all 8 address registers) ===
+  code.prg.000000.bin      off  43940  lea/movea $00B80000, a5
+  code.prg.000000.bin      off  47508  lea/movea $00B80000, a5
+  code.prg.000000.bin      off  50200  lea/movea $00B80030, a2
+  code.prg.000000.bin      off  50316  lea/movea $00B80030, a2
+  intro.prg.000000.bin     off  31708  lea/movea $00B80000, a5
+
+=== byte-pattern counts (context only) ===
+  B80038         7
+  B8003C         4
+  C0DE0000       0
+  bare 00B800xx  498

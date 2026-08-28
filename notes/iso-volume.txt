@@ -1,0 +1,115 @@
+=== PRIMARY VOLUME DESCRIPTOR ===
+image bytes            5138432 (2509 sectors of 2048)
+descriptor type        1
+standard identifier    'CD001'
+version                1
+system identifier      'CDTV                            '
+volume identifier      'Universe\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+volume space size      2429 sectors (LE) / 2429 (BE)
+volume set size        1
+volume sequence        1
+logical block size     2048
+path table size        30
+L path table           20
+L path table optional  20
+M path table           19
+M path table optional  19
+root dir extent        22, 4096 bytes
+root dir date          1978-01-01 00:00:00 +0
+volume set identifier  '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+publisher identifier   'Core Design\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+data preparer          'D J Pocock - ISOCD 1.04 by Pantaray, Inc. USA -\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+application identifier 'Iniverse CD32\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+copyright file         '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+abstract file          '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+bibliographic file     '\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00'
+creation date          1994-09-13 11:48:04.00 +0
+modification date      None
+expiration date        None
+effective date         None
+file structure version 1
+
+=== STRING FIELD PADDING ===
+system identifier        space        value='CDTV'
+volume identifier        NUL          value='Universe'
+volume set identifier    empty(NUL)   value=''
+publisher                NUL          value='Core Design'
+data preparer            NUL          value='D J Pocock - ISOCD 1.04 by Pantaray, Inc. USA -'
+application identifier   NUL          value='Iniverse CD32'
+
+=== DESCRIPTOR SECTORS ===
+sector 17 == sector 16: True
+sector 18 type 255 id 'CD001'
+
+=== .TM POINTER ===
+{'tag_offset': 888, 'constant': 20, 'length': 2048, 'lba': 21, 'fs_record': True}
+whole block          sha1 c5ffcef2a5e33d2df606185823cd95d1c174d65f
+banner 0x000..0x44C  sha1 8d84115154d70360b3469acc99cdad3db0ed2c92
+object 0x44C..0x7B8  sha1 690aae24a96b69659066e691d0b07db301260572
+
+=== DIRECTORIES (3) ===
+  /                        lba     22    4096 bytes
+  /C                       lba     26    2048 bytes
+  /s                       lba     24    2048 bytes
+
+=== DIRECTORY RECORDS FOR DIRECTORIES ===
+  /C                       1994-08-26 14:02:54 +0
+  /s                       1994-08-26 14:04:05 +0
+
+=== FILES (52) ===
+      25        59  1994-08-26 14:04:05 +0   /s/Startup-Sequence
+      27     13200  1993-11-11 09:50:58 +0   /C/SetPatch
+      34       204  1993-11-03 11:22:26 +0   /C/noopenwb
+      35      3492  1993-05-19 12:06:29 +0   /C/FreeAnim
+      37     40820  1994-08-26 18:59:56 +0   /loader
+      57     37841  1994-09-13 09:30:14 +0   /code.prg
+      76       583  1994-08-26 11:30:42 +0   /copper.prg
+      77      5532  1994-08-26 11:30:09 +0   /1meg.pak
+      80      5757  1994-08-26 11:30:48 +0   /all.all
+      83    138332  1994-08-26 11:30:23 +0   /book.dat
+     151      3014  1994-08-26 11:30:29 +0   /book.pak
+     153     17392  1994-08-26 11:31:09 +0   /boris.spr
+     162     23356  1994-08-26 11:31:13 +0   /boris2.spr
+     174     17446  1994-08-26 11:30:56 +0   /fmem.pak
+     183       374  1994-08-26 11:31:05 +0   /hand.spr
+     184     12181  1994-08-26 11:30:52 +0   /icons.all
+     190      7604  1994-08-26 11:31:34 +0   /icons1.pak
+     194    269774  1994-08-26 11:29:56 +0   /intro.dat
+     326     22696  1994-08-26 11:30:00 +0   /intro.pak
+     338     29996  1994-09-13 09:30:19 +0   /intro.prg
+     353    135927  1994-08-26 11:31:47 +0   /king.dat
+     420     23482  1994-08-26 11:31:38 +0   /king.pak
+     432       502  1994-08-26 11:30:04 +0   /lang.pak
+     433      2038  1994-08-26 11:29:18 +0   /logo.pak
+     434      4093  1994-08-26 11:31:32 +0   /menu.dat
+     436    261659  1994-09-02 13:56:46 +0   /part1.dat
+     564     66877  1994-08-26 11:38:19 +0   /part10.dat
+     597    155375  1994-08-31 09:39:38 +0   /part11.dat
+     673    249670  1994-09-02 13:57:12 +0   /part12.dat
+     795    281618  1994-08-26 11:36:26 +0   /part13.dat
+     933    277394  1994-08-26 11:36:42 +0   /part14.dat
+    1069    142080  1994-08-26 11:36:52 +0   /part15.dat
+    1139     23598  1994-08-26 11:36:55 +0   /part16.dat
+    1151     80824  1994-08-26 11:37:02 +0   /part17.dat
+    1191     58806  1994-08-26 11:31:30 +0   /part18.dat
+    1220     20160  1994-08-26 11:31:24 +0   /part19.dat
+    1230    233642  1994-09-02 13:56:56 +0   /part2.dat
+    1345    217532  1994-08-26 11:32:52 +0   /part3.dat
+    1452    274910  1994-08-26 11:34:27 +0   /part4.dat
+    1587    177862  1994-08-26 11:34:38 +0   /part5.dat
+    1674     56186  1994-09-02 13:57:00 +0   /part6.dat
+    1702    139761  1994-08-26 11:34:52 +0   /part7.dat
+    1771    160743  1994-08-26 11:35:02 +0   /part8.dat
+    1850    288510  1994-08-26 11:38:14 +0   /part9.dat
+    1991     70194  1994-08-26 11:32:58 +0   /scene10.dat
+    2026     73012  1994-08-26 11:33:03 +0   /scene11.dat
+    2062     35482  1994-08-26 11:35:06 +0   /scene37.dat
+    2080     36134  1994-08-26 11:37:05 +0   /scene38.dat
+    2098     45772  1994-08-26 11:31:19 +0   /scene39.dat
+    2121     64414  1994-08-26 11:38:50 +0   /scene51.dat
+    2153     44874  1994-08-26 11:38:54 +0   /scene56.dat
+    2175     44855  1994-08-26 11:29:36 +0   /title.np
+
+=== SECTOR MAP (declared 2429 sectors, image 2509) ===
+  UNCLAIMED   2197..2428      232 sectors  all zero
+  overrun beyond declared: 80 sectors, all zero
