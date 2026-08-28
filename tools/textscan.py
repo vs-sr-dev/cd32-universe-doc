@@ -120,6 +120,11 @@ def main():
     ap.add_argument('root')
     ap.add_argument('--dump')
     ap.add_argument('--csv')
+    ap.add_argument('--max', type=int, default=0,
+                    help='truncate each dumped string to N characters '
+                         '(0 = no truncation). The committed note uses 64: '
+                         'this repository documents the structure of the '
+                         "game's script, it does not redistribute it.")
     args = ap.parse_args()
 
     files = []
@@ -150,7 +155,10 @@ def main():
             if o == 0:
                 dump.append('%4d --EMPTY SLOT--' % i)
             else:
-                dump.append('%4d @%-7d %s  %s' % (i, o, h.hex(), decode(t)))
+                d = decode(t)
+                if args.max and len(d) > args.max:
+                    d = d[:args.max] + ' [...%d more]' % (len(d) - args.max)
+                dump.append('%4d @%-7d %s  %s' % (i, o, h.hex(), d))
         dump.append('')
 
     tables.sort(key=lambda r: -r[5])
@@ -167,7 +175,22 @@ def main():
     print('bytes scanned      %d' % total_blob)
 
     if args.dump:
-        open(args.dump, 'w', encoding='utf-8').write('\n'.join(dump))
+        head = []
+        if args.max:
+            head = [
+                'Strings truncated to %d characters.' % args.max,
+                '',
+                "This note records the shape of Universe's string tables --"
+                ' slot index, byte',
+                'offset, record header, and enough text to identify the'
+                ' record. Run the tool',
+                'without --max against your own disc image for the full'
+                ' text: this repository',
+                'documents the structure of the script, it does not'
+                ' redistribute it.',
+                '', '']
+        open(args.dump, 'w', encoding='utf-8').write(
+            '\n'.join(head + dump))
     if args.csv:
         open(args.csv, 'w').write(
             'blob,bytes,slots,empty,unique,textbytes\n' +

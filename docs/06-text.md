@@ -69,8 +69,10 @@ bytes that scale with the length of the line — `08` on a two-line balloon,
 
 **Empty slots exist and mean something.** An entry of `0`, or a record that is
 a header with no text, is a slot nobody filled. The scan finds 23 of them
-across 2,109 slots — `icons.all` slot 0 and slot 22 among them, in the table of
-inventory descriptions.
+across 2,109 slots. Only two are null pointers — `icons.all` slots 0 and 22, in
+the table of inventory descriptions — and four more are the same four indices
+in two different copies of one table; see
+[10-leftovers.md](10-leftovers.md).
 
 ## How the four languages sit on the disc
 

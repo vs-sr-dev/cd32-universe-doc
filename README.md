@@ -84,6 +84,12 @@ a `c/` directory — timestamps to the second included.
 `block1_1.np` through `block5_4.np` and `capt.np`, 32 % of the loader table,
 with `block5` listed before `block4`.
 
+**Four slots empty in both copies of the same table.** Two `part` files carry
+the ship's star-map gazetteer, identical entry for entry except the three
+destinations that chapter offers — and slots 12, 13, 15 and 40 are empty in
+both, at the ends of two runs, in a table that otherwise describes thirty
+places in two or three sentences each.
+
 **A complete floppy save-disk system in a CD32 executable** — `Please insert a
 save game disk.`, a format prompt, a filename entry prompt — and 40 bytes
 further into `code.prg` a full **UK Amiga keyboard map** to service it, on a

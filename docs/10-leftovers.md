@@ -133,16 +133,48 @@ A backtick where an apostrophe belongs — one key to the left. The rest of
 `icons.all` uses `'` correctly, so it is a typing slip in one description out
 of 39 that got through proofreading in four languages.
 
-## Empty slots
+## Empty slots, and four that are empty in every copy
 
-23 of 2,109 string-table slots are empty — either a null pointer or a record
-header with no text behind it. Two of them are in `icons.all`, the table of
-inventory descriptions: **slot 0 and slot 22**, which are two objects the
-player can be told nothing about.
+23 of 2,109 string-table slots hold no text. Two of them — `icons.all` slots
+**0 and 22** — are **null pointers**, the only two on the disc, in the table of
+inventory descriptions: two objects the player can be told nothing about. The
+other 21 are records that exist and point at a zero-length string.
 
-In the `part9.dat` conversation table, records 45, 51 and 61 are empty and
-record 57 is a four-byte header with no string. Four unfilled branches out of
-63 in one conversation.
+The interesting ones are not scattered. Two `part` files carry the same
+**star-map gazetteer**, the table behind the ship's navigation console, and the
+two copies are identical entry for entry except for slots 8, 9 and 10 — the
+three destinations that chapter lets you plot a course to:
+
+```
+slot   part3.dat                        part14.dat
+   0   In no time the PTV space vehicle is hurtling ...   (same)
+   4   Monitor / Console / Planet                         (same)
+   8   Balkamos 7                       Daarlor-Korv
+   9   Jor-Slev 4                       Siruf 2
+  10   Loksass 3                        Ankarlon 5
+  11   Laying in course to ...                            (same)
+  12   -- EMPTY --                      -- EMPTY --
+  13   -- EMPTY --                      -- EMPTY --
+  14   <ff><ff> and no text             <ff><ff> and no text
+  15   -- EMPTY --                      -- EMPTY --
+  16   The Plexus ...                                     (same)
+  ...  24 more gazetteer entries, all identical
+  40   -- EMPTY --                      -- EMPTY --
+  41   Sector is out of range of current fuel supply      (same)
+```
+
+**Slots 12, 13, 15 and 40 are empty in both copies, and slot 14 is a header
+with nothing behind it.** Two of two. The rest of the table is a complete
+in-fiction gazetteer — thirty entries from `The Plexus` and `Kal Khoum Galaxy`
+to `Wheel world` and `Jud-Fornos`, each with two or three sentences of
+description — so these are four places the ship's console has a slot for and
+nobody wrote.
+
+Their position says something too: 12, 13 and 15 sit between the
+course-plotting message (11) and the first gazetteer entry (16), and 40 sits
+between the last one (39) and the out-of-fuel refusal (41). They are the ends
+of two runs, which is where an unfinished list stops rather than where a
+deliberate gap would be.
 
 ## Duplicated slots
 
