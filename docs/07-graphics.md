@@ -170,12 +170,30 @@ python3 tools/picture.py <a 64,064 blob> bg.png --masks
 is missing and the output looks like a stride error, which is worth stating
 because it cost an hour here.
 
-Not every 64,064 blob renders correctly with the palette in its own tail: the
-in-game backgrounds come out over-saturated while the standalone 48,064-byte
-pictures (`king.pak`, `intro.pak`) come out clean. The likeliest reason is
-the 3,200 reserved copper slots above — a per-scanline palette would make a
-single stored 32-entry table only the base state. That is not established; see
-[12-open-questions.md](12-open-questions.md) item 5.
+### A palette for every line
+
+The in-game backgrounds do not use the palette in their own tail. The room
+carries another one, raw, right after its packed overlay:
+
+```
+16 words      colours 16-31, the same for the whole screen
+200 times     a mask word, then one word for each bit set
+              (bit 15 = colour 1 ... bit 1 = colour 15)
+```
+
+`code.prg` (unpacked offset 10,484) turns it into a copper list with up to
+fifteen colour changes on each line, which is what the two regions of 3,200
+slots are for. With half-brite on top, one background shows over 200 colours.
+
+```
+python3 tools/linepal.py <a 64,064 blob> <the raw gap> out.png
+```
+
+Checked on scene 3 against the original code running in an emulated machine:
+93.0 % of the pixels are identical, against 48.4 % with the tail palette. The rest is what the game draws on top: a
+door, a hatch, Boris and the pointer.
+[notes/line-palettes.txt](../notes/line-palettes.txt) lists 27 such palettes,
+those that start a raw gap.
 
 `title.np` is neither size — 68,810 bytes, opening with a structured header
 (`005c 0028 0050 1380 0000 0000 4231 0040 …`) rather than plane data. It is a

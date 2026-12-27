@@ -87,6 +87,28 @@ driver**, and it is a direct consequence of the boot chain: kill the OS at
 `loader` and every service you wanted comes back as something you have to
 write.
 
+### What a save holds
+
+The driver keeps the console's own file system: the magic `$0056A900`, which it
+writes itself on a blank memory, then a file `SAVEGAME` for the application
+`UNIVERSE`. There is one save, of 180 bytes:
+
+| offset | what |
+|---:|---|
+| `$08` | scene |
+| `$0A` `$0C` `$0E` | Boris: x, height, depth |
+| `$10` | the way he faces |
+| `$12` | 256 game flags, one bit each |
+| `$32` | 47 objects, two bits each: where it was, gone, or moved |
+| `$42` | five bytes for each moved object: scene, x, y |
+| `$74`–`$8D` | the view, and the room's current map and hotspots, as pointers |
+| `$8E` | the inventory, one bit for each object |
+| `$98` | the music |
+
+The list at `$42` has room for ten objects before it runs into `$74`, which has
+already been written, and nothing checks. Whether a game can get that far has
+not been tried.
+
 ## The pad, and a keyboard that cannot be there
 
 ```
@@ -98,7 +120,8 @@ $BFE001           CIA-A port A, in the EEPROM driver
 $BFED01           CIA-B interrupt control, in the CD driver
 ```
 
-Both joystick data registers and the `POTGO`/`POTGOR` pair — the standard
+`JOY0DAT` belongs to a mouse routine that nothing calls
+([05-script-engine.md](05-script-engine.md)). Both joystick data registers and the `POTGO`/`POTGOR` pair — the standard
 CD32 pad read, clocking the extra buttons out of the potentiometer lines. Both
 ports are touched, as on Guardian.
 

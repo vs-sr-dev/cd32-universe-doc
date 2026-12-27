@@ -102,6 +102,11 @@ DE  Landeplatz - REF.28b
     Dies ist der Landeplatz f<81>r den Palladon-Distrikt und daher generel...
 ```
 
+Each room says how long its four blocks are: the longword at `+$6a` of the
+overlay's header points to four lengths, English, French, German and Italian,
+and the engine copies the one it wants to where the text is read. `all.all` and
+`icons.all` have the same four offsets in `code.prg`.
+
 ## Encoding
 
 **7-bit ASCII plus CP437 for the accented range.** 23 distinct high bytes are
@@ -168,9 +173,10 @@ verbs   PICKUP  LOOK  COMMUNICATE  ACTION  JUMP  DUCK  ATTACK  MIND
 modes   OPTIONS  INVENTORY  INFO  DISK I/O
 ```
 
-`SHOUT`, `TALK` and `WHISPER` are three volumes of the same action and
-`MIND`/`MIND BOLT` are a pair, which is more verb granularity than the genre
-usually ships.
+**Only thirteen of the 23 verbs have a button** (`python3 tools/engine.py`).
+`COMMUNICATE`, `ACTION`, `DUCK`, `MIND`, `GIVE`, `OPERATE`, `EXAMINE`, `SHOUT`,
+`WHISPER` and `MIND BOLT` are labels that no menu shows: a larger design, or an
+earlier one.
 
 The rest of `all.all` is the refusal messages (`You can't pick that up!`,
 `Get real!`, `You aren't carrying anything!`), the connecting words the parser
@@ -214,8 +220,8 @@ disc — the third Pocock master in a row where the name leads nowhere.
 
 **There is no version string anywhere.** No `$VER:` in any game file; the only
 two on the disc belong to `SetPatch` and `noopenwb`. No naked build banner
-either — nothing between an `rts` and the next routine, no diagnostic panel,
-no date. On Banshee 23 bytes of banner dated the disc; on Fire & Ice a
+either — nothing between an `rts` and the next routine, no date. (There is a
+crash panel, with no version on it: see [10-leftovers.md](10-leftovers.md).) On Banshee 23 bytes of banner dated the disc; on Fire & Ice a
 developer panel did. Here the only datable thing is the timestamp log, and
 that is enough (see [02-filesystem.md](02-filesystem.md)) — but the *release*
 version of the game is not recoverable from the disc, and that is the answer.

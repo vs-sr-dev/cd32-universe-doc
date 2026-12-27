@@ -1,0 +1,72 @@
+=== scenes: where they are, and their music ===
+   0  part1.dat + 0          track 2
+   1  part1.dat + 101350     track 2
+   2  part1.dat + 159946     track 4
+   3  part1.dat + 219822     track 4
+   4  part2.dat + 0          track 14
+   5  part2.dat + 58016      track 13
+   6  part2.dat + 122986     track 4
+   7  part2.dat + 185862     track 13
+   8  part3.dat + 0          track -
+   9  scene10.dat            track 6
+  10  scene11.dat            track 3
+  11  part3.dat + 98082      track 23
+  12  part3.dat + 150108     track -
+  13  part3.dat + 150108     track 18
+  14  part3.dat + 170924     track 9
+  15  part4.dat + 0          track 4
+  16  part4.dat + 143768     track 4
+  17  part4.dat + 214472     track 4
+  18  part5.dat + 0          track 5
+  19  part5.dat + 126086     track 14
+  20  part6.dat + 0          track 16
+  21  part7.dat + 0          track 19
+  22  part8.dat + 0          track 5
+  23  part8.dat + 56260      track 5
+  24  part8.dat + 110110     track 16
+  25  part9.dat + 0          track 5
+  26  part9.dat + 77216      track 5
+  27  part9.dat + 137946     track 8
+  28  part9.dat + 199608     track 5
+  29  part10.dat + 0         track 5
+  30  part11.dat + 0         track 13
+  31  part11.dat + 200910    track -
+  32  part12.dat + 0         track 8
+  33  part12.dat + 58240     track 8
+  34  part12.dat + 119044    track 8
+  35  part12.dat + 175274    track 20
+  36  scene37.dat            track -
+  37  scene38.dat            track -
+  38  scene39.dat            track 22
+  39  part13.dat + 0         track 16
+  40  part13.dat + 57610     track 14
+  41  part13.dat + 166814    track 7
+  42  part13.dat + 224532    track 4
+  43  part13.dat + 276282    track 13
+  44  part14.dat + 0         track 12
+  45  part14.dat + 100876    track 6
+  46  part14.dat + 191444    track 3
+  47  part14.dat + 225000    track 6
+  48  part15.dat + 0         track 3
+  49  part15.dat + 70002     track 3
+  50  scene51.dat            track 14
+  51  part16.dat + 0         track 9
+  52  nothing ($11e54)       track -
+  53  nothing ($0)           track -
+  54  part17.dat + 0         track -
+  55  scene56.dat            track 18
+  56  part18.dat + 0         track 9
+  57  part19.dat + 0         track 17
+  CD tracks named by a scene or a room: 22 -- [2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+
+=== verbs that have a button ===
+  main bar: PICKUP ($72ac), OPTIONS ($74f0), USE ($7b94), LOOK ($7b3e), TALK ($8b6c), ATTACK ($81f8), INVENTORY ($92e6)
+  second bar: INSERT ($7544), PUSH/PULL ($774a), JUMP ($7e3a), WEAR ($7824), THROW ($786a), COMBINE ($7962), OPEN/CLOSE ($7db4), EAT/DRINK ($779e), INFO ($961a)
+
+=== COMBINE ===
+  Canister + Droid -> Droid + Canister
+  Brandy + Synthetic Carvite -> Brandy + Carvite
+  Power Gem + Cloaking Device -> Power Gem
+  Power Gem + Batteries -> Powered up Gem
+  Piece of Star Chart + Piece of Star Chart -> Star Chart
+  Star Chart + Metal Bar -> Star Chart + Spindle

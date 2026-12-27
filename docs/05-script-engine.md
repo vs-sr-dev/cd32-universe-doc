@@ -211,32 +211,30 @@ Objects are 62-byte records; vector entry 4 looks for a free one among 32.
 
 ## Hotspots
 
-The point-and-click's clickable regions are 16-bit records terminated by
-`ffff`. Each ends with **two message identifiers whose high bit is set** and
-begins with two, three or four geometry words — the record is variable length
-and the terminator is the only delimiter. One complete table, from
-`part4.dat` at unpacked offset 3,796 (13 records, 78 bytes):
+> **Corrected 2026-12-27.** The records are not variable in length, and `ffff`
+> is not a terminator: it is a field that is nearly always unused.
+
+A room's clickable regions are fixed 22-byte records, up to a word with its top
+bit set:
 
 ```
-0080 0060           8013 8014  ffff
-0060 0038 0018      8013 8014  ffff
-00b8 0038 0028 0028 8013 8014  ffff      <- x=184  y=56  w=40  h=40
-00b8 0004 0024 0024 8013 8014  ffff
-00f8 002c 0048 0048 8015 8016  ffff
-00dc 001c 002c 000c 8017 8018  ffff
-0109 0010 0018 0014 8017 8018  ffff
-0120 0008 0020 0018 8017 8018  ffff
-00f8 0014 0010 0008 8017 8018  ffff
-00b8 0028 0030 000e 8017 8018  ffff
-00aa 0030 000c 000c 8017 8018  ffff
-001e 0080 000e 0024 8019 801a  ffff
-00ae 0038 0018      801b 801c  ffff
++0   x, y, width, height        four words
++8   description, name          two message ids; the top bit means the room's own table
++12  ffff                       the object to pick up, where there is one
++14  code                       what an object must match to be used here
++16  action                     index into the room's action records, 42 bytes each
++18  flags                      a longword: the verbs that do something here
 ```
 
-Every geometry value fits a 320 x 200 screen. The message pairs are shared:
-**six of the thirteen regions point at `8017`/`8018`**, four at `8013`/`8014`,
-and three have a pair to themselves. Thirteen clickable regions, five distinct
-responses — which is the room-building economy of the genre made visible.
+From `part1.dat`, scene 3 (`python3 tools/engine.py _work/unpacked --hotspots`
+prints all 472):
+
+```
+   x    y    w    h  code act  flags
+ 232   88   56   72    2   4  08000000  Door
+  84   48   30   44    0   1  00000000  Door
+ 118   60   10   10    0   5  00020000  Termial Console
+```
 
 **These records are also the reason a raw Akiko scan misfires on this disc.**
 `00 B8 00 38` is the byte pattern of the Akiko chunky-to-planar port and it is
@@ -245,9 +243,58 @@ hits on the disc and four for `00 B8 00 3C`, none in code, all in resource
 data. See [09-hardware.md](09-hardware.md) for how the real references are
 found and where they are.
 
+## What each verb asks for
+
+A verb is a handler in `code.prg`, and each has its own test. A bit of the
+hotspot's flag longword must be set; the verbs that take an object also want the
+object to carry the same bit, and **its code to equal the hotspot's**.
+
+| verb | flag bit | an object? |
+|---|---:|---|
+| PUSH/PULL | 16 | |
+| USE, on its own | 17 | |
+| OPEN/CLOSE | 18 | |
+| WEAR | 20 | |
+| LOOK, with an effect | 21 | without the bit, it shows the description |
+| JUMP | 25 | |
+| PICKUP | 24 | |
+| INSERT ... into | 26 | bit 26 and the code |
+| THROW ... at | 27, and not 24 | bit 27 and the code |
+| USE ... with | 30 | bit 30 and the code |
+| ATTACK ... with | 31 | bit 31 and the code |
+| EAT/DRINK | | bit 19 of the object |
+| COMBINE | | a list of six recipes, and nothing else |
+
+So nothing carries over from one verb to another: two objects that COMBINE
+cannot be USEd together, and a vehicle that takes JUMP refuses USE. The refusal
+is a stock sentence either way.
+
+The six recipes, and the scenes with their music, are in
+[notes/engine.txt](../notes/engine.txt).
+
+## Scenes
+
+A table of 58 scenes gives each one a part and an address in it, or a file of
+its own. Vector entry 31 goes to scene `d0 - 1`; `$65a(a5)` says by which
+entrance.
+
+**Four entries are dead.** No code names scenes 12, 31, 52 or 53. Scene 12
+repeats scene 13's address, 31 points two bytes before the end of `part11.dat`,
+52 has the accent table where its file name should be, and 53 is empty. Entering
+12 or 31 by hand crashes the game. Whether they were rooms once is not on the disc.
+
+## Walking to a click
+
+`code.prg` can walk Boris to where a pointer clicks (address `$580E`): it takes
+the point, or a hotspot's own standing place, finds a way there and runs if the
+same place is clicked twice. It waits for a flag, `$07(a5)`, that nothing
+raises. The routine that did (`$3552`) reads a **mouse in port 1**,
+counters and both buttons, and is on the disc with no caller. On the CD32 the
+pad walks Boris directly and moves the pointer only while a verb wants a target.
+
 ## What is not resolved
 
-The three mechanisms are mapped, but most of the vector table is not: of 123
-entries only a handful have a name here (2, 7 and 64 are the flags, 4 spawns an
-object). There is no symbol table and no debug string to anchor the rest. See
+Most of the vector table: of 123 entries only a handful have a name here (2, 7
+and 64 are the flags, 4 spawns an object, 6 is the random number, 31 changes
+scene, 85 plays music). There is no symbol table to anchor the rest. See
 [12-open-questions.md](12-open-questions.md), item 4.

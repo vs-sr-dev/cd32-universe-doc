@@ -145,6 +145,8 @@ Python 3, no dependencies beyond `Pillow` (for the renderers) and `capstone`
 | `textscan.py` | finds and dumps the string tables, both record shapes, empty slots kept |
 | `langsplit.py`, `slots.py` | language blocks, slot occupancy, translation completeness |
 | `dispatch.py` | finds the inline dispatch tables and counts their entries |
+| `engine.py` | the engine's tables: scenes, music, verbs, recipes, hotspots |
+| `linepal.py` | renders a background with its per-line palette |
 | `overlays.py` | finds the native room overlays, proves their load address, measures their code |
 | `relocs.py`, `dis68k.py` | hunk structure and relocations; M68K disassembly with branch targets recomputed |
 | `copperfind.py`, `copperpal.py` | copper lists, with `BPU3` handled; 24-bit palettes from `LOCT` pairs |
@@ -159,7 +161,8 @@ Python 3, no dependencies beyond `Pillow` (for the renderers) and `capstone`
 `regscan.py`, `dffscan.py`, `akiko.py` and `audiotracks.py` are carried from
 the sibling repositories in this series. `packscan.py`, `containers.py`,
 `unpackall.py`, `textscan.py`, `langsplit.py`, `slots.py`, `dispatch.py`,
-`picture.py`, `band.py`, `overlays.py` and `akiko2.py` are new here — `akiko2.py` because the
+`picture.py`, `band.py`, `overlays.py`, `engine.py`, `linepal.py` and
+`akiko2.py` are new here — `akiko2.py` because the
 inherited `akiko.py` returns a false negative on this disc, which is itself a
 finding ([09-hardware.md](docs/09-hardware.md)).
 
@@ -173,6 +176,8 @@ python3 tools/unpackall.py _work/iso _work/unpacked
 python3 tools/band.py     _work/iso _work/unpacked
 python3 tools/textscan.py _work/unpacked --dump notes/text-dump.txt
 python3 tools/overlays.py _work/unpacked > notes/overlays.txt
+python3 tools/engine.py   _work/unpacked > notes/engine.txt
+python3 tools/linepal.py --list _work/unpacked > notes/line-palettes.txt
 python3 tools/picture.py  _work/unpacked/king.pak/king.pak.000000.bin king.png
 ```
 

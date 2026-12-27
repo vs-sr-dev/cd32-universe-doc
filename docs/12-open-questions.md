@@ -45,19 +45,9 @@ The measurement that would settle it is a floppy release to diff against. If
 one turns up, do the media-level comparison the checklist's step 15 describes,
 not just a file list.
 
-### 3. How many of the 23 Red Book tracks the game can reach
+### 3. How many of the 23 Red Book tracks the game can reach — answered
 
-The disc never reads its own table of contents and never names a track as an
-immediate. The track number reaches the drive through Akiko's command block at
-`$B80018`, built by code entered from the engine's 123-entry vector table, and
-no literal survives as a recognisable constant in either program. The room
-overlays, which call that table, have not been searched for track numbers.
-
-So this is the third answer in the set's TOC column — not Guardian's (reads the
-TOC, filters on `CONTROL`, 2 of 12 reachable) and not Banshee's or Fire &
-Ice's (never reads it, tracks as constants) — and the reachable count is
-unknown. 23 tracks, 40:37, all distinct by SHA-1, and no upper bound
-established below 23.
+All 23. See [08-audio.md](08-audio.md).
 
 ### 4. What the 123 engine entries do
 
@@ -71,23 +61,12 @@ test a flag, and 4 spawns an object. Also unidentified: terminal code `$F3`,
 animation commands `$FFEC`, `$FF74`–`$FF60` and `$FF5C`, and whether any text
 uses the flag codes `$F0` and `$F1`.
 
-### 5. The palette of the in-game backgrounds, and `title.np`
+### 5. `title.np`
 
-The 48,064-byte pictures render correctly from the 32-entry 12-bit palette in
-their own last 64 bytes — `king.pak` and `intro.pak` both come out clean. The
-64,064-byte in-game backgrounds do **not**: the six bitplanes are unambiguous
-(rendered one at a time as monochrome they are a coherent landscape) but the
-colours come out over-saturated.
-
-The likeliest reason is the **two 3,200-instruction reserved copper regions**
-in `copper.prg` — 16 writes per scanline for 200 lines, which would make a
-stored 32-entry table only the base state of a per-line palette. That is an
-inference from the slot arithmetic, not a measurement: no code was found
-writing into those slots, and finding it means following the engine's vector
-table into the display routines.
-
-`title.np` is a third format — 68,810 bytes, neither picture size, opening
-`005c 0028 0050 1380 0000 0000 4231 0040` — and is not decoded.
+68,810 bytes, neither picture size, opening `005c 0028 0050 1380 0000 0000 4231
+0040`, and not decoded. (This item also asked for the palette of the in-game
+backgrounds: it changes on every line, and is in
+[07-graphics.md](07-graphics.md).)
 
 ### 6. What the four-byte speech record header means
 

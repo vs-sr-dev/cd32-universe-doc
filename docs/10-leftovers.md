@@ -208,6 +208,33 @@ game does not appear to have.
 else on the disc**. That is the third Pocock master in a row where the name
 leads nowhere and the fourth overall.
 
+## A crash panel of its own
+
+`code.prg` handles the processor's exceptions 2 to 15 itself. It masks the
+interrupts, sets up a one-bitplane display and prints, from a string at unpacked
+offset 10,330:
+
+```
+guru            the exception's number
+d0 ... d7   a0 ... a7
+access  addr  inst  sr  pc
+stack
+```
+
+then stops with `STOP #$2700`. The first three lines after the registers are
+filled only for bus and address errors, whose frame has them. The text uses a
+little font of its own. It is a tool for whoever was debugging a game with no
+operating system under it, and it shipped. A disc error is cruder: a red screen,
+for ever.
+
+## Things with no way in
+
+* ten verbs with a label and no button ([06-text.md](06-text.md));
+* four scenes of 58 ([05-script-engine.md](05-script-engine.md));
+* the mouse, and walking to where it clicks (the same page);
+* `MUSIC ON /SOUND FX ON` and an empty routine in the main loop
+  ([08-audio.md](08-audio.md)).
+
 ## What is *not* here
 
 Worth recording as results in their own right:
@@ -216,7 +243,7 @@ Worth recording as results in their own right:
 * **no `.info` files** — so the shared-icon check that identified Blitz Basic 2
   on two other discs has no answer here;
 * **no symbol table** in either program — nothing was left unstripped;
-* **no debug strings**, no diagnostic panel, no assertion text, no
+* **no debug strings** beyond the crash panel above, no assertion text, no
   "internal hardware error" of the kind Microcosm shipped 195 copies of;
 * **no `$VER:`** on any game file and no naked build banner;
 * **no eighth cruncher** — one codec, used everywhere;

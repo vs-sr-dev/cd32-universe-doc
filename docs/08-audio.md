@@ -83,27 +83,37 @@ The service routine reads `move.l $8(a5),d2 / and.l $4(a5),d2` and tests bits
 at `$BFED01` — an interrupt handler for the drive, hand-written, running with
 the OS switched off.
 
-## The TOC question
+## Which track, and when
 
-**The game does not read the disc's table of contents**, and it does not name
-tracks as constants in an `io_Offset` either, because there is no `io_Offset`.
-What it does instead is not established from this disc: the track number
-reaches the drive through the Akiko command block at `$B80018`, built by code
-that is entered from the engine's vector table, and no literal track number
-survives as a recognisable immediate in either program.
+> **Corrected 2026-12-27.** This section said that the game does not read the
+> disc's table of contents, and that how it chooses a track was unknown.
 
-So the third case in this set's TOC column is neither Guardian's (reads the
-TOC and filters on the `CONTROL` bits, two tracks reachable of twelve) nor
-Banshee's and Fire & Ice's (never reads it, names tracks as constants). It is
-**a third answer: reaches the hardware directly and builds the command by
-hand**. How many of the 23 tracks the game can actually reach is open — see
-[12-open-questions.md](12-open-questions.md) item 3.
+The driver has one entry point, with a command in `d0`. Command 7 plays tracks
+and command 9 gives a track's start and length, **from the table of contents**,
+which the driver reads when it starts. The game uses the length to loop: it
+starts a track again four seconds before its end.
 
-What the disc does say, in `all.all` slot 26, is that the player chooses:
+The track comes from a table in `code.prg`: a scene has a music number, a room
+can set another in `$84(a5)`, and a second table turns the number into a track.
+The routine (vector entry 85) refuses anything outside 2 to 24.
+
+**All 23 tracks are used.** `python3 tools/engine.py _work/unpacked` finds 22
+named by a scene or a room; track 10 is the introduction's, in `intro.prg`. In
+the set's TOC column this is a fourth answer: the TOC is read, for the lengths,
+and the tracks are constants.
+
+## There are no sound effects
+
+Neither the two programs nor any of the 54 room overlays writes an audio
+register to play something, the only `DMACON` values that switch channels on
+leave the four audio ones out, and the disc holds no sample. The nearest things
+to an effect are the short tracks.
+
+Two traces suggest that some version had them. `all.all` slot 26 is
 
 ```
 MUSIC ON /SOUND FX ON
 ```
 
-one label with a slash in it, toggling two things — which, given that Paula is
-idle, means both of them are Red Book.
+and no menu found shows it; and the main loop calls a routine, at `$AB0A`, that
+is a single `rts`. A floppy release would settle it.
