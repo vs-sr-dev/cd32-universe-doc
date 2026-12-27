@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Find Universe's bytecode dispatch tables and count their opcodes.
+"""Find Universe's inline dispatch tables and count their entries.
+
+The 16-entry table decodes the control codes in terminal text and the 41-entry
+one the animation commands; see docs/05-script-engine.md.
 
 The engine's interpreters all have the same shape, and it is the shape a
 dispatch table has when the table is *inline*, immediately after the code that

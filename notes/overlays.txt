@@ -1,0 +1,69 @@
+=== load address: longwords in $70000..$7FFFF ===
+  base $78000   after an rts  1003   inside the blob  4614 of 4818
+  base $77e00   after an rts    84   inside the blob  3747 of 4818
+  base $77f00   after an rts    65   inside the blob  4069 of 4818
+  base $78500   after an rts    65   inside the blob  2911 of 4818
+
+=== native code per overlay (conservative) ===
+    1074 of   4570 bytes   263 ins   22 rts  part1.dat.000000.000002.gap000000.bin
+    1196 of   2656 bytes   314 ins   21 rts  part1.dat.000000.101352.gap000000.bin
+    1012 of   3150 bytes   263 ins   23 rts  part1.dat.000000.159948.gap000000.bin
+    1494 of   4424 bytes   381 ins   33 rts  part1.dat.000000.219824.gap000000.bin
+     578 of   2516 bytes   153 ins   14 rts  part10.dat.000000.000002.gap000000.bin
+    3926 of  10424 bytes   988 ins   91 rts  part11.dat.000000.000002.gap000000.bin
+    1068 of   2856 bytes   263 ins   19 rts  part12.dat.000000.000002.gap000000.bin
+     632 of   2368 bytes   162 ins   13 rts  part12.dat.000000.058242.gap000000.bin
+     324 of   1636 bytes    86 ins    8 rts  part12.dat.000000.119046.gap000000.bin
+     646 of   3290 bytes   167 ins   15 rts  part12.dat.000000.175276.gap000000.bin
+     662 of    844 bytes   180 ins    6 rts  part13.dat.000000.276284.bin
+     632 of   2720 bytes   170 ins   12 rts  part13.dat.000000.000002.gap000000.bin
+    2332 of   7932 bytes   561 ins   47 rts  part13.dat.000000.057612.gap000000.bin
+    3412 of   6128 bytes   922 ins   57 rts  part13.dat.000000.166816.gap000000.bin
+     706 of   2174 bytes   196 ins   12 rts  part13.dat.000000.224534.gap000000.bin
+    3802 of   5842 bytes   979 ins   51 rts  part14.dat.000000.000002.gap000000.bin
+    1216 of   3540 bytes   281 ins   19 rts  part14.dat.000000.100878.gap000000.bin
+     154 of    904 bytes    36 ins    2 rts  part14.dat.000000.191446.gap000000.bin
+     340 of   2354 bytes    78 ins   11 rts  part14.dat.000000.225002.gap000000.bin
+     994 of   2458 bytes   265 ins   17 rts  part15.dat.000000.000002.gap000000.bin
+    1290 of   3108 bytes   337 ins   27 rts  part15.dat.000000.070004.gap000000.bin
+     438 of    732 bytes   127 ins    5 rts  part16.dat.000000.000002.gap000000.bin
+      26 of    394 bytes     7 ins    1 rts  part17.dat.000000.000002.bin
+      66 of    806 bytes    16 ins    3 rts  part18.dat.000000.000002.gap000000.bin
+     166 of    336 bytes    47 ins    2 rts  part19.dat.000000.000002.gap000000.bin
+    1204 of   4048 bytes   318 ins   22 rts  part2.dat.000000.000002.gap000000.bin
+     918 of   2508 bytes   232 ins   13 rts  part2.dat.000000.058018.gap000000.bin
+     946 of   2886 bytes   256 ins   22 rts  part2.dat.000000.122988.gap000000.bin
+     234 of    968 bytes    61 ins    6 rts  part2.dat.000000.185864.gap000000.bin
+     836 of   1314 bytes   210 ins   11 rts  part3.dat.000000.150110.bin
+    3918 of   6010 bytes  1011 ins   50 rts  part3.dat.000000.000002.gap000000.bin
+    1114 of   2026 bytes   289 ins   12 rts  part3.dat.000000.098084.gap000000.bin
+      16 of    282 bytes     5 ins    1 rts  part3.dat.000000.170926.gap000000.bin
+    5020 of  10612 bytes  1264 ins   79 rts  part4.dat.000000.000002.gap000000.bin
+    1436 of   4280 bytes   353 ins   30 rts  part4.dat.000000.143770.gap000000.bin
+    1636 of   4770 bytes   437 ins   31 rts  part4.dat.000000.214474.gap000000.bin
+    1626 of   4416 bytes   383 ins   27 rts  part5.dat.000000.000002.gap000000.bin
+    4820 of   7752 bytes  1271 ins   76 rts  part5.dat.000000.126088.gap000000.bin
+    1102 of   2790 bytes   244 ins   25 rts  part6.dat.000000.000002.gap000000.bin
+    2732 of   3568 bytes   752 ins   49 rts  part7.dat.000000.000002.gap000000.bin
+     386 of   1288 bytes   100 ins    9 rts  part8.dat.000000.000002.gap000000.bin
+    1056 of   3390 bytes   281 ins   15 rts  part8.dat.000000.056262.gap000000.bin
+     316 of   2028 bytes    79 ins   11 rts  part8.dat.000000.110112.gap000000.bin
+     516 of   2628 bytes   126 ins   13 rts  part9.dat.000000.000002.gap000000.bin
+     718 of   2996 bytes   175 ins   15 rts  part9.dat.000000.077218.gap000000.bin
+     826 of   2590 bytes   215 ins   12 rts  part9.dat.000000.137948.gap000000.bin
+     790 of   2254 bytes   202 ins   14 rts  part9.dat.000000.199610.gap000000.bin
+    1356 of   5146 bytes   345 ins   38 rts  scene10.dat.000000.gap000000.bin
+    2442 of   5888 bytes   599 ins   33 rts  scene11.dat.000000.gap000000.bin
+     504 of    732 bytes   142 ins    4 rts  scene37.dat.000000.bin
+     472 of    964 bytes   135 ins    5 rts  scene38.dat.000000.bin
+       0 of    354 bytes     0 ins    0 rts  scene39.dat.000000.gap000000.bin
+     836 of   3060 bytes   223 ins   14 rts  scene51.dat.000000.gap000000.bin
+      20 of    304 bytes     6 ins    1 rts  scene56.dat.000000.bin
+  54 overlays, 170014 bytes, of which code 65982: 16956 instructions, 1169 rts
+  engine vector entries called: 100 of 123
+
+=== code.prg ===
+  12259 instructions, 42816 bytes
+
+=== information-terminal pages ===
+  204 pages (all languages); $FF x350  $FE x88  $FD x137  $FA x205  $F9 x391  $F6 x1  $F4 x16  $F3 x8  $F2 x4

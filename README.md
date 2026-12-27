@@ -30,14 +30,13 @@ read off the disc, none of it taken on trust.
 
 ## Highlights
 
-**A bytecode interpreter with sixteen opcodes.** `code.prg` dispatches on the
-*complement* of an opcode byte, so the commands are `$F0`–`$FF` and every byte
-below `$F0` is inline data. Each handler advances an explicit program counter
-in `$62e(a5)` by its own instruction length. Two more dispatch forms sit beside
-it: a 41-entry table (40 distinct handlers) indexed by a signed word taken
-straight out of a data record, and a list of longwords in which a positive
-value is a code address and a negative one is a command index. No earlier disc
-in this series has had a script VM.
+**The room logic is native 68000 code.** 54 overlays, one per room, assembled
+for `$78000`, hold about 17,000 instructions and call the engine through its
+123-entry vector table. Beside them sit two small languages: sixteen control
+codes (`$F0`–`$FF`) inside the text of the information terminals, which can
+pause, draw clickable links and set game flags, and a 41-command animation
+sequencer that can write engine variables and call native code. An earlier
+version of these documents took the first of the two for the game's script VM.
 
 **Three levels of RNC ProPack inside one another.** The census finds 47 packed
 files; a magic scan validated at every byte offset by running the decompressor
@@ -112,7 +111,7 @@ adjacent key wrong, on a retail pressing.
 | [02-filesystem.md](docs/02-filesystem.md) | 52 files, the timestamp log, directory order, the two shared utilities |
 | [03-boot-chain.md](docs/03-boot-chain.md) | boot script, SetPatch, the loader, the memory map, where the OS dies |
 | [04-compression.md](docs/04-compression.md) | RNC ProPack 1, three nesting levels, the container shapes, the census |
-| [05-script-engine.md](docs/05-script-engine.md) | the bytecode VM, its opcode table, the other two dispatch forms, hotspots |
+| [05-script-engine.md](docs/05-script-engine.md) | the native room overlays, the terminal markup, the animation sequencer, hotspots |
 | [06-text.md](docs/06-text.md) | string tables, four languages, CP437, the verb table, the credits |
 | [07-graphics.md](docs/07-graphics.md) | the copper list, Extra-Half-Brite, the picture format, the Blitter |
 | [08-audio.md](docs/08-audio.md) | 23 Red Book tracks, the Akiko CD driver, and what Paula is not doing |
@@ -145,7 +144,8 @@ Python 3, no dependencies beyond `Pillow` (for the renderers) and `capstone`
 | `band.py` | the three figures — on disc, resident, used — per file |
 | `textscan.py` | finds and dumps the string tables, both record shapes, empty slots kept |
 | `langsplit.py`, `slots.py` | language blocks, slot occupancy, translation completeness |
-| `dispatch.py` | finds the bytecode dispatch tables and counts their opcodes |
+| `dispatch.py` | finds the inline dispatch tables and counts their entries |
+| `overlays.py` | finds the native room overlays, proves their load address, measures their code |
 | `relocs.py`, `dis68k.py` | hunk structure and relocations; M68K disassembly with branch targets recomputed |
 | `copperfind.py`, `copperpal.py` | copper lists, with `BPU3` handled; 24-bit palettes from `LOCT` pairs |
 | `picture.py` | renders the two picture formats, with Extra-Half-Brite |
@@ -159,7 +159,7 @@ Python 3, no dependencies beyond `Pillow` (for the renderers) and `capstone`
 `regscan.py`, `dffscan.py`, `akiko.py` and `audiotracks.py` are carried from
 the sibling repositories in this series. `packscan.py`, `containers.py`,
 `unpackall.py`, `textscan.py`, `langsplit.py`, `slots.py`, `dispatch.py`,
-`picture.py`, `band.py` and `akiko2.py` are new here — `akiko2.py` because the
+`picture.py`, `band.py`, `overlays.py` and `akiko2.py` are new here — `akiko2.py` because the
 inherited `akiko.py` returns a false negative on this disc, which is itself a
 finding ([09-hardware.md](docs/09-hardware.md)).
 
@@ -172,6 +172,7 @@ python3 tools/isodump.py "Universe (1994)(Core)(M4)(Track 01 of 24)[!].iso" \
 python3 tools/unpackall.py _work/iso _work/unpacked
 python3 tools/band.py     _work/iso _work/unpacked
 python3 tools/textscan.py _work/unpacked --dump notes/text-dump.txt
+python3 tools/overlays.py _work/unpacked > notes/overlays.txt
 python3 tools/picture.py  _work/unpacked/king.pak/king.pak.000000.bin king.png
 ```
 

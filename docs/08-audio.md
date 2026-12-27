@@ -97,7 +97,7 @@ TOC and filters on the `CONTROL` bits, two tracks reachable of twelve) nor
 Banshee's and Fire & Ice's (never reads it, names tracks as constants). It is
 **a third answer: reaches the hardware directly and builds the command by
 hand**. How many of the 23 tracks the game can actually reach is open — see
-[12-open-questions.md](12-open-questions.md) item 4.
+[12-open-questions.md](12-open-questions.md) item 3.
 
 What the disc does say, in `all.all` slot 26, is that the player chooses:
 

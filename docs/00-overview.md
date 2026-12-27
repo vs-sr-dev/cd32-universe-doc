@@ -4,7 +4,7 @@
 this Amiga CD32 / CDTV documentation series and the **first point-and-click**
 in it, which matters more than the genre label suggests: every earlier disc
 here treats text as decoration, and this one stores 602,344 bytes of prose in
-four languages and runs the game out of a bytecode interpreter.
+four languages and gives every room a program of its own.
 
 Everything below is measured from the disc. Where a figure could not be
 established it is in [12-open-questions.md](12-open-questions.md) with the
@@ -47,15 +47,13 @@ The correlation between that one PVD field and the trailing zero run is now
 four for four against ten discs at 32. Written down before the sector map was
 built. [01](01-disc-image.md)
 
-**A bytecode interpreter with sixteen opcodes.** `code.prg` holds a dispatch
-table entered with the *complement* of an opcode byte, so the sixteen commands
-are `$F0`–`$FF` and every byte below `$F0` is inline data. Each handler reads
-its operands through `(a0)+` and advances an explicit program counter held in
-`$62e(a5)` by its own instruction length. A second table of 41 entries (40
-distinct handlers, one duplicate) sits beside it, and a third dispatch form
-walks a list of longwords in which a positive value is a code address and a
-negative one is a command index. No disc in this set has had a script VM
-before. [05](05-script-engine.md)
+**The room logic is native 68000 code.** Each of 54 rooms carries its own
+overlay, assembled for `$78000`: about 17,000 instructions in all, calling the
+engine through its 123-entry vector table. Two small languages sit beside it.
+The text of the information terminals has sixteen control codes, `$F0`–`$FF`,
+that pause, draw clickable links and can set game flags; and a sequencer with
+41 commands (40 distinct handlers) drives the animations and can call native
+code. [05](05-script-engine.md)
 
 **Three levels of RNC ProPack inside one another.** 342 validated packed
 streams, every CRC good, at nesting depths 0, 1 and 2 — a file that is one RNC
@@ -105,7 +103,7 @@ they were pressed onto the disc as zeros. The buffer is 40,002 bytes and the
 | [02-filesystem.md](02-filesystem.md) | 52 files, the timestamp log, directory order, the two shared utilities |
 | [03-boot-chain.md](03-boot-chain.md) | boot script, SetPatch, the loader, the memory map, and where the OS dies |
 | [04-compression.md](04-compression.md) | RNC ProPack 1, three nesting levels, the container shapes, the census |
-| [05-script-engine.md](05-script-engine.md) | the bytecode VM, its opcodes, the other two dispatch forms |
+| [05-script-engine.md](05-script-engine.md) | the native room overlays, the terminal markup, the animation sequencer |
 | [06-text.md](06-text.md) | string tables, four languages, CP437, the verb table, the credits |
 | [07-graphics.md](07-graphics.md) | the copper list, EHB, the picture format, the Blitter |
 | [08-audio.md](08-audio.md) | 23 Red Book tracks, the CD driver, and what Paula is not doing |

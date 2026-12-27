@@ -104,8 +104,9 @@ part9.dat    288,510 bytes on disc, one stream -> 289,522 bytes
 ```
 
 The raw gaps are not padding. They carry the resource headers (32-bit offset
-tables whose first word is the table's own length), the hotspot tables, and
-the script bytecode. On `part1.dat` the depth-2 gaps open with a run of 32-bit
+tables whose first word is the table's own length), the hotspot tables, the
+animation data, and **native 68000 code**: they are the room overlays described
+in [05-script-engine.md](05-script-engine.md). On `part1.dat` the depth-2 gaps open with a run of 32-bit
 offsets — `0000 0000 0000 a12a 0000 acc2 0000 092c` — which is the resource
 directory for that block.
 
@@ -117,7 +118,7 @@ Walking the tree and classifying the leaves:
 |---|---|
 | 0 | the file wrapper, or a scene container |
 | 1 | pictures (48,064 and 64,064 bytes — see [07](07-graphics.md)), sprite banks, per-block resource tables |
-| 2 | **the text**, in four languages, and the script data |
+| 2 | **the text**, in four languages, and the room overlays |
 
 The prose is at the bottom. Of the 49 string tables the scan finds, **47 are depth-1 or
 depth-2 blobs**; the only two at depth 0 are `all.all` and `icons.all`, the

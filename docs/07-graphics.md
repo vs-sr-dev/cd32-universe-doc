@@ -116,6 +116,12 @@ Guardian's cookie-cut, which is the same minterm with `USEA` clear and
 `BLTADAT` loaded outside the loop. The minterm alone does not identify the
 operation and here it is the ordinary case.
 
+**Scope.** These counts cover `code.prg` and `intro.prg`. Some room overlays
+([05-script-engine.md](05-script-engine.md)) also load `$dff000` and drive the
+Blitter directly: eleven base loads in five files. The sites read so far are
+`$09F0` copies and `$0FCA` masked bobs, with immediate `BLTSIZE` values of
+their own.
+
 ## Where the frame ends
 
 **Planar in, planar out — the seventh case in a row.** The Blitter writes

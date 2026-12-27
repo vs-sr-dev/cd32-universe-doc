@@ -1,6 +1,6 @@
 # 11. Executables
 
-Four programs ship on this disc and only one of them is an AmigaDOS hunk file
+Four program files ship on this disc and only one of them is an AmigaDOS hunk file
 the operating system can load.
 
 | file | on disc | resident | format |
@@ -72,15 +72,17 @@ Bytes 4–11 are `bsr.w` and `bra.w` — entry and initialisation. Then, from by
     744  4e f9 ...
 ```
 
-**123 entries.** This is the engine's exported interface, and three separate
-parts of the program reach it:
+**123 entries.** This is the engine's exported interface, reached from:
 
+* **the 54 room overlays**, native code that calls 100 of the 123 entries (see
+  [05-script-engine.md](05-script-engine.md));
 * the four `jsr d16(a6)` sites in `code.prg` with positive displacements —
   12, 186, 384 and 510, i.e. entries 2, 31, 64 and 85;
-* bytecode opcodes `$F1` and `$F0`, which call entries 2 and 64 through the
+* the terminal text codes `$F1` and `$F0`, which set and clear a flag by calling entries 2 and 64 through the
   table pointer held in `$55a(a5)` (see
   [05-script-engine.md](05-script-engine.md));
-* the longword script lists, where a negative value is an index into it.
+* the room-entry call lists, where a negative value is an index into it. No room
+  on the disc has one.
 
 So `$55a(a5)` holds the address of byte 12 of `code.prg`, and the vector table
 is the boundary between the engine and everything that scripts it.

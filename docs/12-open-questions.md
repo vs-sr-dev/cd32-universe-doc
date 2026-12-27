@@ -50,7 +50,8 @@ not just a file list.
 The disc never reads its own table of contents and never names a track as an
 immediate. The track number reaches the drive through Akiko's command block at
 `$B80018`, built by code entered from the engine's 123-entry vector table, and
-no literal survives as a recognisable constant in either program.
+no literal survives as a recognisable constant in either program. The room
+overlays, which call that table, have not been searched for track numbers.
 
 So this is the third answer in the set's TOC column — not Guardian's (reads the
 TOC, filters on `CONTROL`, 2 of 12 reachable) and not Banshee's or Fire &
@@ -58,16 +59,17 @@ Ice's (never reads it, tracks as constants) — and the reachable count is
 unknown. 23 tracks, 40:37, all distinct by SHA-1, and no upper bound
 established below 23.
 
-### 4. The exact bytecode grammar
+### 4. What the 123 engine entries do
 
-The 16-opcode VM is fully mapped: opcodes `$F0`–`$FF`, index = `~opcode`,
-program counter in `$62e(a5)`, instruction lengths 1 to 4. What is *not*
-established is where a script starts, how a block ends, and how the three
-dispatch mechanisms interleave.
+This item used to ask for the grammar of a bytecode. There is none: the room
+logic is native code, and the two small languages beside it are mapped in
+[05-script-engine.md](05-script-engine.md).
 
-The 41-entry table's handlers are identified only by the state they touch, not
-by name, and there is no symbol table or debug string in either program to
-anchor them. See [05-script-engine.md](05-script-engine.md).
+What is missing is the meaning of the engine's vector table. The overlays call
+100 of the 123 entries and only a handful are named: 2, 64 and 7 set, clear and
+test a flag, and 4 spawns an object. Also unidentified: terminal code `$F3`,
+animation commands `$FFEC`, `$FF74`–`$FF60` and `$FF5C`, and whether any text
+uses the flag codes `$F0` and `$F1`.
 
 ### 5. The palette of the in-game backgrounds, and `title.np`
 
@@ -146,7 +148,7 @@ the other eight control bytes match exactly and these two do not.
 | Akiko `$B80038`/`$B8003C` → negative | correct, 0 of 14 |
 | Akiko `$C0DE0000` → negative | correct, 0 of 14 |
 | compression ⇔ floppy ancestor | holds, but not an independent test — the ancestor evidence is overwhelming and so is the compression |
-| a script interpreter exists | **found** — 16 opcodes, three dispatch forms |
+| a script interpreter exists | **mostly no** — first recorded as found; the 16 opcodes are terminal text markup and the room logic is native 68000 |
 | a still-image codec behind the backgrounds | **no** — pictures are raw planar at two fixed sizes |
 | an eighth cruncher | **no** — one codec, RNC ProPack 1, everywhere |
 | nesting, after Fire & Ice | **found, one level deeper** — RNC inside RNC inside RNC |

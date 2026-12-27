@@ -225,7 +225,7 @@ Worth recording as results in their own right:
   of 68000 points under the programmer's initials) has nothing to work on
   here.
 
-Eight negatives on a disc that gave up a script VM, an EEPROM driver and
+Eight negatives on a disc that gave up a program per room, an EEPROM driver and
 eighteen missing files. The negatives are cheap and two of them — the missing
 `$VER:` and the missing banner — are why the timestamp log in
 [02-filesystem.md](02-filesystem.md) is the only thing dating this release.

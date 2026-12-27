@@ -154,6 +154,7 @@ directly instead — see [08-audio.md](08-audio.md) and
 | `$007000`–`$013D00` | six bitplanes, 8,800 bytes each | `copper.prg`, `BPL1PT`…`BPL6PT` spaced `$2260` |
 | `$003754` | the dummy sprite all eight sprite pointers share | `copper.prg` |
 | `$070000` | `intro.prg`, decrunched and entered | `loader` |
+| `$078000` | the current room's overlay: header, tables and native code | `code.prg`, `lea $78000,a6`; see [05](05-script-engine.md) |
 | `$080400` | passed to `intro.prg` in `d0`; also stored at `$320` | `loader` |
 | `$180000` | a second control block of the same shape | `intro.prg`, first instruction `lea $180000,a6` |
 | `$200000` | top of memory | `loader`, `move.l #$200000,4(a0)` |
@@ -162,7 +163,11 @@ directly instead — see [08-audio.md](08-audio.md) and
 and nothing on the disc probes for more.
 
 The resource files carry **absolute pointers into this map**: values like
-`$00078FFC` and `$0007901A` appear inside `part4.dat`'s unpacked data, aimed at
-the `intro.prg` image at `$70000`. That is only possible because every address
+`$00078FFC` and `$0007901A` appear inside `part4.dat`'s unpacked data. They
+point into the room overlay itself, which is loaded at `$78000`; these two are
+data records in the same blob. The range also falls inside the `intro.prg`
+image (`$70000`–`$79302`), which an earlier version of this page took for the
+target. Pointers like these are only possible
+because every address
 in the system is fixed at build time, which is what taking the machine over
 buys.

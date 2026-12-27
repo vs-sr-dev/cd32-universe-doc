@@ -65,7 +65,7 @@ printable and the first byte of text always is, which is the whole test.
 The header itself is `xx xx ww hh`: `ffff` or a small pair, then two layout
 bytes that scale with the length of the line — `08` on a two-line balloon,
 `$58` on a sixteen-line one. The exact geometry is not pinned down; see
-[12-open-questions.md](12-open-questions.md) item 8.
+[12-open-questions.md](12-open-questions.md) item 6.
 
 **Empty slots exist and mean something.** An entry of `0`, or a record that is
 a header with no text, is a slot nobody filled. The scan finds 23 of them
@@ -151,6 +151,10 @@ which are the same 16 records in four languages:
 `0x04` exactly 11, which is what a page-break or a picture-change code looks
 like: it is a property of the presentation, not of the words. `0x0a` tracks
 the length of the translation, as a newline should.
+
+Those are the intro's codes. The information terminals inside the game use a
+different set, `$F0`–`$FF`, with operands: see
+[05-script-engine.md](05-script-engine.md), section 2.
 
 ## The interface
 
