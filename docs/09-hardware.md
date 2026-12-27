@@ -109,6 +109,36 @@ The list at `$42` has room for ten objects before it runs into `$74`, which has
 already been written, and nothing checks. Whether a game can get that far has
 not been tried.
 
+### A failed load starts the room again
+
+Loading calls the driver, and when it answers with a negative number the menu
+should stay as it was. The error is lost one routine later. Addresses in
+`code.prg`, which are the unpacked offsets less four:
+
+```
+096b2  bsr.w  load
+096b6  bmi.b  096ee              ; failed? tidy up and leave
+096b8  ...                       ; loaded: go to the scene in $5a0(a5)
+
+       load, when the driver has failed:
+0995a  bsr.w  0679a              ; close the menu
+0995e  sf.b   $4(a5)             ; does not touch the flags
+09962  rts
+
+0679a  ...
+067ac  move.w #$1, $76(a5)       ; clears N
+067b2  rts
+```
+
+The caller tests a flag that `$67AC` has just cleared, takes the load for a good
+one, and goes to the scene the player is already in: the room begins again, with
+its arrival text. On the console it takes a Load with nothing saved to see it.
+`RESTORE GAME`, on the restart screen (scene 57), has the same test at `$96FC`
+and the same fault. Saving is not affected: it tests the driver's answer itself,
+at `$9988`.
+
+Reproduced by running the game with a blank memory.
+
 ## The pad, and a keyboard that cannot be there
 
 ```

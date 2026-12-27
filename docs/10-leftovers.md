@@ -77,7 +77,8 @@ The save system that actually runs is the one described in
 [09-hardware.md](09-hardware.md): a hand-written I²C driver for the CD32's
 serial EEPROM, at `$B80030`. So this disc carries **two save systems**, one of
 which cannot possibly work on the hardware it shipped on, complete with its
-own menu label and its own keyboard driver.
+own menu label and its own keyboard driver. The one that does run has a bug of
+its own: [a failed load starts the room again](09-hardware.md#a-failed-load-starts-the-room-again).
 
 That is a third independent trace of an earlier release, alongside the two
 below.
